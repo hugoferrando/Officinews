@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T06:38:56+01:00",
+ "updatedAt": "2026-11-29T06:38:41+01:00",
  "articles": [
   {
    "id": "tamiflu-suspension-buvable-reserve-jeunes-enfants",
@@ -43,6 +43,23 @@
    ]
   },
   {
+   "id": "pharmacies-rurales-syndicats-critique",
+   "date": "2026-11-27",
+   "rank": 2,
+   "source": "Quotidien",
+   "category": "Profession",
+   "title": "Pharmacies rurales : pourquoi les syndicats dénoncent une fausse bonne idée",
+   "summary": "Les syndicats jugent inadaptée la proposition de loi censée faciliter la réouverture de pharmacies en zone rurale et critiquent ses effets sur le maillage officinal.",
+   "comptoir": "Rien ne change pour l'instant à l'officine : texte encore en discussion, à suivre via le syndicat.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/pharmacies-rurales-pourquoi-les-syndicats-denoncent-une-fausse-bonne-idee",
+   "tags": [
+    "pharmacies rurales",
+    "maillage",
+    "syndicats",
+    "proposition de loi"
+   ]
+  },
+  {
    "id": "has-cnil-ia-soins-guide",
    "date": "2026-11-27",
    "rank": 3,
@@ -64,6 +81,22 @@
     "CNIL",
     "bon usage",
     "données de santé"
+   ]
+  },
+  {
+   "id": "dermatologie-cursus-officinaux",
+   "date": "2026-11-27",
+   "rank": 3,
+   "source": "Quotidien",
+   "category": "Profession",
+   "title": "Six organisations de dermatologie proposent d'intégrer un enseignement au cursus des officinaux",
+   "summary": "Des organisations de dermatologie demandent qu'un enseignement dédié à la peau soit ajouté à la formation des pharmaciens d'officine.",
+   "comptoir": "Rien ne change pour l'instant : simple proposition, pas de modification du cursus actée.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/six-organisations-de-dermatologie-proposent-dintegrer-un-enseignement-au-cursus-des-officinaux",
+   "tags": [
+    "dermatologie",
+    "formation",
+    "cursus"
    ]
   },
   {

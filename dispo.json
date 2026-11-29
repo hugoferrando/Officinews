@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T06:39:11+01:00",
+ "updatedAt": "2026-11-29T06:38:56+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
   {
@@ -41,6 +41,15 @@
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-11-27",
+   "nom": "Spécialités à base de furosémide 20 mg et 40 mg, comprimé",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-11-27",
    "nom": "Pipéracilline Panpharma 4 g, poudre pour solution injectable",
    "remise": null,
    "domaines": [
@@ -54,6 +63,15 @@
    "remise": "2026-11-27",
    "domaines": [
     "Neurologie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-11-27",
+   "nom": "Icatibant Zentiva 30 mg, solution injectable en seringue préremplie",
+   "remise": "2026-11-26",
+   "domaines": [
+    "Cardiologie"
    ]
   },
   {
@@ -281,15 +299,6 @@
    "remise": "2026-10-30",
    "domaines": [
     "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-19",
-   "nom": "Spécialités à base de furosémide 20 mg et 40 mg, comprimé",
-   "remise": null,
-   "domaines": [
-    "Cardiologie"
    ]
   },
   {
@@ -783,15 +792,6 @@
    "remise": null,
    "domaines": [
     "Endocrinologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-10-30",
-   "nom": "Icatibant Zentiva 30 mg, solution injectable en seringue préremplie",
-   "remise": null,
-   "domaines": [
-    "Cardiologie"
    ]
   },
   {
