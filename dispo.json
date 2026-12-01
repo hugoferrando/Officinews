@@ -1,7 +1,52 @@
 {
- "updatedAt": "2026-11-30T06:38:52+01:00",
+ "updatedAt": "2026-12-01T06:38:48+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-11-30",
+   "nom": "Xarelto 1 mg/ml, granulés pour suspension buvable",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-11-30",
+   "nom": "Rythmol 300 mg, comprimé pelliculé sécable",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-11-30",
+   "nom": "Oravir 500 mg, comprimé pelliculé",
+   "remise": null,
+   "domaines": [
+    "Infectiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-11-30",
+   "nom": "Nifédipine Arrow L.P. 30 mg, comprimé pelliculé à libération prolongée",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-11-30",
+   "nom": "Clopidogrel 75 mg, comprimé pelliculé",
+   "remise": "2026-09-07",
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
   {
    "statut": "Rupture de stock",
    "maj": "2026-11-27",
@@ -79,6 +124,15 @@
    "maj": "2026-11-27",
    "nom": "Icatibant Zentiva 30 mg, solution injectable",
    "remise": "2026-11-26",
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-11-27",
+   "nom": "Furosémide 20 mg et 40 mg, comprimés",
+   "remise": null,
    "domaines": [
     "Cardiologie"
    ]
@@ -353,15 +407,6 @@
    "remise": null,
    "domaines": [
     "Endocrinologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-19",
-   "nom": "Furosémide 20 mg et 40 mg, comprimés",
-   "remise": null,
-   "domaines": [
-    "Cardiologie"
    ]
   },
   {
@@ -1063,15 +1108,6 @@
   {
    "statut": "Rupture de stock",
    "maj": "2026-10-19",
-   "nom": "Xarelto 1 mg/ml, granulés pour suspension buvable",
-   "remise": null,
-   "domaines": [
-    "Cardiologie"
-   ]
-  },
-  {
-   "statut": "Rupture de stock",
-   "maj": "2026-10-19",
    "nom": "Oxybate de sodium REIG Jofre 500 mg/ml, solution buvable",
    "remise": null,
    "domaines": [
@@ -1176,15 +1212,6 @@
    "remise": null,
    "domaines": [
     "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-10-13",
-   "nom": "Rythmol 300 mg, comprimé pelliculé sécable",
-   "remise": "2026-10-01",
-   "domaines": [
-    "Cardiologie"
    ]
   },
   {
@@ -1654,15 +1681,6 @@
    "remise": "2026-08-31",
    "domaines": [
     "Psychiatrie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-01",
-   "nom": "Zeffix 5 mg/ml, solution buvable",
-   "remise": "2026-09-01",
-   "domaines": [
-    "Infectiologie"
    ]
   },
   {
@@ -2344,15 +2362,6 @@
    "remise": null,
    "domaines": [
     "Endocrinologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2025-03-27",
-   "nom": "Clopidogrel 75 mg, comprimé pelliculé",
-   "remise": null,
-   "domaines": [
-    "Cardiologie"
    ]
   },
   {

@@ -1,6 +1,97 @@
 {
- "updatedAt": "2026-11-30T06:38:52+01:00",
+ "updatedAt": "2026-12-01T06:38:33+01:00",
  "articles": [
+  {
+   "id": "furosemide-dispensation-unite-arrete",
+   "date": "2026-11-30",
+   "rank": 1,
+   "source": "Quotidien",
+   "category": "Ruptures & tensions",
+   "title": "Furosémide en tension : la dispensation à l'unité autorisée",
+   "summary": "Un arrêté publié au Journal officiel autorise la délivrance à l'unité du furosémide 20 et 40 mg, en raison de la tension d'approvisionnement. Le Moniteur précise le cas d'une spécialité importée.",
+   "comptoir": "Vérifier les modalités de l'arrêté avant de délivrer à l'unité et expliquer au patient pourquoi la boîte n'est pas complète.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/furosemide-en-tension-la-dispensation-lunite-autorisee",
+   "related": [
+    {
+     "label": "Le Moniteur : délivrance à l'unité d'une spécialité importée",
+     "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-la-delivrance-a-lunite-dune-specialite-importee-desormais-autorisee",
+     "source": "Moniteur"
+    }
+   ],
+   "tags": [
+    "furosémide",
+    "tension",
+    "dispensation à l'unité",
+    "arrêté"
+   ]
+  },
+  {
+   "id": "enfants-risque-grippe-vaccination",
+   "date": "2026-11-30",
+   "rank": 2,
+   "source": "Quotidien",
+   "category": "Vaccins",
+   "title": "Enfants à risque : renforcer la vaccination",
+   "summary": "L'Assurance maladie rappelle que les enfants exposés à un risque de grippe grave peuvent être vaccinés ; la couverture reste insuffisante.",
+   "comptoir": "Proposer la vaccination antigrippale aux parents d'enfants à risque et vérifier avec eux les conditions de prise en charge.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/enfants-risque-renforcer-la-vaccination",
+   "tags": [
+    "grippe",
+    "vaccination",
+    "enfants",
+    "prévention"
+   ]
+  },
+  {
+   "id": "vyndaqel-generiques-pressions-pfizer",
+   "date": "2026-11-30",
+   "rank": 3,
+   "source": "Quotidien",
+   "category": "Profession",
+   "title": "Génériques du Vyndaqel : les pharmaciens dénoncent les pressions de Pfizer",
+   "summary": "Les génériques du tafamidis, disponibles depuis le 19 novembre, ne couvrent que la forme la plus rare d'amylose ; des pharmaciens signalent des pressions du laboratoire princeps.",
+   "comptoir": "Se référer aux règles de substitution applicables avant de délivrer un générique du tafamidis.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/generiques-du-vyndaqel-les-pharmaciens-denoncent-les-pressions-de-pfizer",
+   "tags": [
+    "tafamidis",
+    "générique",
+    "substitution"
+   ]
+  },
+  {
+   "id": "ma-certif-pro-sante-ouverture",
+   "date": "2026-11-30",
+   "rank": 4,
+   "source": "Quotidien",
+   "category": "Réglementation",
+   "title": "Le téléservice « Ma Certif. Pro santé » est officiellement ouvert",
+   "summary": "Ce téléservice permet aux professionnels de santé relevant d'un ordre, dont les pharmaciens, de suivre leur certification périodique.",
+   "comptoir": "Rien ne change dans l'immédiat au comptoir : les pharmaciens de l'équipe peuvent créer leur compte pour suivre leur certification.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/le-teleservice-ma-certif-pro-sante-est-officiellement-ouvert",
+   "tags": [
+    "certification périodique",
+    "pharmaciens",
+    "téléservice"
+   ]
+  },
+  {
+   "id": "tranxene-endoxan-remise-disposition",
+   "date": "2026-11-30",
+   "rank": 5,
+   "source": "Moniteur",
+   "category": "Ruptures & tensions",
+   "title": "Tranxène 20 mg/2 ml, Endoxan 50 mg : les dates de remise à disposition annoncées",
+   "summary": "L'ANSM actualise les délais de retour en disponibilité de deux spécialités encore en tension.",
+   "comptoir": "Consulter les dates annoncées avant de prévenir les patients ou les prescripteurs, sans promettre de retour avant la date indiquée.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/tranxene-20-mg-2-ml-endoxan-50-mg-les-dates-de-remise-a-disposition-annoncees",
+   "tags": [
+    "Tranxène",
+    "Endoxan",
+    "tension",
+    "remise à disposition"
+   ],
+   "approx": true
+  },
   {
    "id": "tamiflu-suspension-buvable-reserve-jeunes-enfants",
    "date": "2026-11-27",
