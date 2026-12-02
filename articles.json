@@ -1,6 +1,102 @@
 {
- "updatedAt": "2026-12-01T06:38:33+01:00",
+ "updatedAt": "2026-12-02T06:38:12+01:00",
  "articles": [
+  {
+   "id": "rosp-declarations-2026-ouverture",
+   "date": "2026-12-01",
+   "rank": 1,
+   "source": "Quotidien",
+   "category": "Profession",
+   "title": "Rosp : ouverture des déclarations le 1er décembre",
+   "summary": "Les titulaires peuvent déclarer leurs indicateurs 2026 sur Amelipro depuis le 1er décembre, avec deux nouveautés par rapport à l'an passé.",
+   "comptoir": "Prévenir le titulaire : la déclaration Rosp 2026 est ouverte sur Amelipro.",
+   "url": "https://www.lequotidiendupharmacien.fr/gestion-de-lofficine/rosp-ouverture-des-declarations-le-1er-decembre",
+   "related": [
+    {
+     "label": "Démarche qualité : 30 minutes pour ne pas passer à côté de la Rosp",
+     "url": "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/demarche-qualite-30-minutes-pour-ne-pas-passer-a-cote-de-la-rosp",
+     "source": "Moniteur"
+    }
+   ],
+   "tags": [
+    "Rosp",
+    "Amelipro",
+    "rémunération"
+   ]
+  },
+  {
+   "id": "ansm-cooperation-controle-substances-actives",
+   "date": "2026-12-01",
+   "rank": 2,
+   "source": "ANSM",
+   "category": "Réglementation",
+   "title": "Qualité des médicaments : l'ANSM pleinement engagée dans la coopération internationale pour contrôler les fabricants de substances actives",
+   "summary": "L'ANSM participe à des actions de coopération entre autorités pour inspecter les fabricants de substances actives, afin de mieux garantir la qualité des médicaments.",
+   "comptoir": "Rien ne change au comptoir : c'est un sujet de surveillance en amont de la chaîne du médicament.",
+   "url": "https://ansm.sante.fr/actualites/qualite-des-medicaments-lansm-pleinement-engagee-dans-la-cooperation-internationale-pour-controler-les-fabricants-de-substances-actives",
+   "tags": [
+    "qualité",
+    "inspection",
+    "substances actives",
+    "ANSM"
+   ]
+  },
+  {
+   "id": "pastilles-nouvelle-liste-jo",
+   "date": "2026-12-01",
+   "rank": 3,
+   "source": "Quotidien",
+   "category": "Réglementation",
+   "title": "Vente de pastilles : et après la trêve des confiseurs",
+   "summary": "Une nouvelle liste de produits autorisés à la vente en pharmacie, parue au Journal officiel, inquiète les professionnels à propos des pastilles.",
+   "comptoir": "Vérifier la liste publiée au Journal officiel avant de recommander ou réassortir les pastilles en rayon ; un délai d'écoulement de 6 mois existe.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/vente-de-pastilles-et-apres-la-treve-des-confiseurs",
+   "related": [
+    {
+     "label": "Marchandises en vente en pharmacie : délai d'écoulement de 6 mois",
+     "url": "https://www.fspf.fr/marchandises-en-vente-en-pharmacie-entree-en-vigueur-du-delai-decoulement-de-6-mois/",
+     "source": "FSPF"
+    }
+   ],
+   "tags": [
+    "pastilles",
+    "liste marchandises",
+    "Journal officiel"
+   ]
+  },
+  {
+   "id": "has-cocaine-crack-note-cadrage",
+   "date": "2026-12-01",
+   "rank": 4,
+   "source": "HAS",
+   "category": "Recommandations",
+   "title": "Consommateurs de cocaïne/crack : repérage, évaluation, accompagnement et soins – note de cadrage",
+   "summary": "La HAS lance les travaux d'une recommandation de bonne pratique sur la prise en charge des consommateurs de cocaïne et de crack ; seule la note de cadrage est publiée.",
+   "comptoir": "Rien ne change pour l'instant : la recommandation finale n'est pas publiée, l'officine peut toutefois rester attentive au repérage et à l'orientation.",
+   "url": "https://www.has-sante.fr/jcms/p_4612129/fr/consommateurs-de-cocaine/crack-reperage-evaluation-accompagnement-et-soins-label-note-de-cadrage",
+   "tags": [
+    "cocaïne",
+    "crack",
+    "addictions",
+    "HAS"
+   ]
+  },
+  {
+   "id": "fspf-smic-grille-salaires-dec-2026",
+   "date": "2026-12-01",
+   "rank": 5,
+   "source": "FSPF",
+   "category": "Profession",
+   "title": "Relèvement du SMIC au 1er décembre 2026",
+   "summary": "Le SMIC augmente de 1,60 % ; la FSPF met à disposition la grille de salaires actualisée de la pharmacie d'officine.",
+   "comptoir": "Le titulaire doit appliquer la nouvelle grille de salaires depuis le 1er décembre.",
+   "url": "https://www.fspf.fr/relevement-du-smic-au-1er-decembre-2026-44/",
+   "tags": [
+    "SMIC",
+    "salaires",
+    "convention collective"
+   ]
+  },
   {
    "id": "furosemide-dispensation-unite-arrete",
    "date": "2026-11-30",

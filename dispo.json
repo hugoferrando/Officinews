@@ -1,7 +1,52 @@
 {
- "updatedAt": "2026-12-01T06:38:48+01:00",
+ "updatedAt": "2026-12-02T06:38:12+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-01",
+   "nom": "Tarka LP 240 mg/4 mg, comprimé pelliculé à libération prolongée",
+   "remise": "2026-11-27",
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-01",
+   "nom": "Tarka LP 180 mg/2 mg, comprimé pelliculé à libération prolongée",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-01",
+   "nom": "Plaquenil 200 mg, comprimé pelliculé",
+   "remise": null,
+   "domaines": [
+    "Immunologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-01",
+   "nom": "Pipéracilline Panpharma 4 g, poudre pour solution injectable",
+   "remise": null,
+   "domaines": [
+    "Infectiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-01",
+   "nom": "Mysoline 250 mg, comprimé sécable",
+   "remise": null,
+   "domaines": [
+    "Neurologie"
+   ]
+  },
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-11-30",
@@ -90,15 +135,6 @@
    "remise": null,
    "domaines": [
     "Cardiologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-27",
-   "nom": "Pipéracilline Panpharma 4 g, poudre pour solution injectable",
-   "remise": null,
-   "domaines": [
-    "Infectiologie"
    ]
   },
   {
@@ -1390,15 +1426,6 @@
    ]
   },
   {
-   "statut": "Rupture de stock",
-   "maj": "2026-09-22",
-   "nom": "Tarka LP 180 mg/2 mg, comprimé pelliculé à libération prolongée",
-   "remise": null,
-   "domaines": [
-    "Cardiologie"
-   ]
-  },
-  {
    "statut": "Remise à disposition",
    "maj": "2026-09-22",
    "nom": "Natulan 50 mg, gélule",
@@ -1645,42 +1672,6 @@
    "remise": null,
    "domaines": [
     "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-02",
-   "nom": "Varilrix, poudre et solvant pour solution injectable",
-   "remise": "2026-09-02",
-   "domaines": [
-    "Infectiologie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-02",
-   "nom": "Téralithe 250 mg, comprimé sécable",
-   "remise": "2026-09-02",
-   "domaines": [
-    "Psychiatrie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-02",
-   "nom": "Divalcote 500 mg, comprimé gastro-résistant",
-   "remise": "2026-09-01",
-   "domaines": [
-    "Psychiatrie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-02",
-   "nom": "Divalcote 250 mg, comprimé gastro-résistant",
-   "remise": "2026-08-31",
-   "domaines": [
-    "Psychiatrie"
    ]
   },
   {
