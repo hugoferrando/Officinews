@@ -1,6 +1,108 @@
 {
- "updatedAt": "2026-12-02T06:38:12+01:00",
+ "updatedAt": "2026-12-03T06:38:57+01:00",
  "articles": [
+  {
+   "id": "has-flash-securite-fers-injectables",
+   "date": "2026-12-02",
+   "rank": 1,
+   "source": "HAS",
+   "category": "Recommandations",
+   "title": "Label - Flash Sécurité Patient – « Fers injectables. Ce n'est pas une mince affaire ! »",
+   "summary": "La HAS publie un Flash Sécurité Patient consacré aux fers injectables, outil destiné à améliorer les pratiques et la sécurité autour de ces traitements.",
+   "comptoir": "Utile pour répondre aux questions sur les perfusions de fer : rien ne change à la dispensation, mais le document sert de repère pour la sécurité du patient.",
+   "url": "https://www.has-sante.fr/jcms/p_4621424/fr/label-flash-securite-patient-fers-injectables-ce-n-est-pas-une-mince-affaire",
+   "tags": [
+    "fer injectable",
+    "sécurité patient",
+    "HAS"
+   ]
+  },
+  {
+   "id": "aglp1-obesite-pediatrie-essais",
+   "date": "2026-12-02",
+   "rank": 2,
+   "source": "Quotidien",
+   "category": "Nouveaux médicaments",
+   "title": "Obésité : l'efficacité des aGLP-1 se confirme en pédiatrie",
+   "summary": "Deux essais de phase 3 indiquent que le sémaglutide et le tirzépatide réduisent le poids d'enfants obèses.",
+   "comptoir": "Rien ne change pour l'instant : ces données d'essais ne modifient ni les indications ni la dispensation, mais peuvent susciter des questions de parents.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/obesite-lefficacite-des-aglp-1-se-confirme-en-pediatrie",
+   "tags": [
+    "GLP-1",
+    "sémaglutide",
+    "tirzépatide",
+    "obésité",
+    "pédiatrie"
+   ]
+  },
+  {
+   "id": "benta-redressement-judiciaire",
+   "date": "2026-12-02",
+   "rank": 3,
+   "source": "Quotidien",
+   "category": "Ruptures & tensions",
+   "title": "Un acteur de la production française de médicaments, placé en redressement judiciaire",
+   "summary": "Le sous-traitant Benta, qui fabrique en France des génériques de paracétamol et d'amoxicilline, est placé en redressement judiciaire.",
+   "comptoir": "À surveiller : risque de tensions sur le paracétamol et l'amoxicilline génériques, à anticiper auprès du grossiste si besoin.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/un-acteur-de-la-production-francaise-de-medicaments-place-en-redressement-judiciaire",
+   "tags": [
+    "Benta",
+    "paracétamol",
+    "amoxicilline",
+    "production"
+   ]
+  },
+  {
+   "id": "fspf-violences-urbaines-aides",
+   "date": "2026-12-02",
+   "rank": 4,
+   "source": "FSPF",
+   "category": "Profession",
+   "title": "Violences urbaines et aides financières : nouveautés",
+   "summary": "Le syndicat présente de nouvelles aides financières après les violences urbaines, dont un fonds de soutien pour les entreprises de moins de 50 salariés.",
+   "comptoir": "Pharmacies touchées ou concernées : regarder les conditions du fonds de soutien auprès du syndicat ou de l'expert-comptable.",
+   "url": "https://www.fspf.fr/violences-urbaines-et-aides-financieres-nouveautes/",
+   "tags": [
+    "FSPF",
+    "aides",
+    "violences urbaines"
+   ]
+  },
+  {
+   "id": "tfr-250-presentations-modifiees",
+   "date": "2026-12-02",
+   "rank": 5,
+   "source": "Moniteur",
+   "category": "Réglementation",
+   "title": "TFR : les tarifs de 250 présentations de médicaments modifiées",
+   "summary": "Les tarifs forfaitaires de responsabilité de 250 présentations de médicaments sont révisés.",
+   "comptoir": "Vérifier les nouveaux TFR dans le logiciel de gestion d'officine avant de délivrer, pour prévenir le patient d'un éventuel reste à charge.",
+   "url": "https://www.lemoniteurdespharmacies.fr/business/economie/vente/tfr-les-tarifs-de-250-presentations-de-medicaments-modifiees",
+   "tags": [
+    "TFR",
+    "tarifs",
+    "génériques"
+   ],
+   "approx": true
+  },
+  {
+   "id": "prescrire-tentin-xurta-a-ecarter",
+   "date": "2026-12-02",
+   "rank": 6,
+   "source": "Moniteur",
+   "category": "Pharmacovigilance",
+   "title": "Pourquoi Tentin et Xurta sont à écarter selon Prescrire ?",
+   "summary": "La liste 2026 des médicaments à écarter de Prescrire inclut deux traitements du TDAH arrivés sur le marché en 2025 et 2026.",
+   "comptoir": "Pas d'obligation, mais si un patient ou un prescripteur s'interroge sur ces deux spécialités, l'avis de Prescrire est un point de discussion.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/pourquoi-tentin-et-xurta-sont-a-ecarter-selon-prescrire",
+   "tags": [
+    "Prescrire",
+    "TDAH",
+    "Tentin",
+    "Xurta"
+   ],
+   "approx": true
+  },
   {
    "id": "rosp-declarations-2026-ouverture",
    "date": "2026-12-01",

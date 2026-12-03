@@ -1,7 +1,53 @@
 {
- "updatedAt": "2026-12-02T06:38:12+01:00",
+ "updatedAt": "2026-12-03T06:38:57+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Rupture de stock",
+   "maj": "2026-12-02",
+   "nom": "Trandolapril 2 mg, gélules",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-02",
+   "nom": "Pipéracilline Panpharma 4 g, poudre pour solution injectable (I.M., I.V.)",
+   "remise": null,
+   "domaines": [
+    "Infectiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-02",
+   "nom": "Fluorouracile Pfizer 50 mg/ml, solution à diluer pour perfusion",
+   "remise": null,
+   "domaines": [
+    "Oncologie/Radiothérapie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-02",
+   "nom": "Duloxétine 30 mg et 60 mg, gélules gastro-résistantes",
+   "remise": "2026-11-13",
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-02",
+   "nom": "Diamox 500 mg, poudre et solvant pour préparation injectable",
+   "remise": null,
+   "domaines": [
+    "Ophtalmologie",
+    "Pneumologie"
+   ]
+  },
   {
    "statut": "Remise à disposition",
    "maj": "2026-12-01",
@@ -268,15 +314,6 @@
    "statut": "Rupture de stock",
    "maj": "2026-11-25",
    "nom": "Fluorouracile Pfizer 50 mg/ml, solution à diluer pour perfusion, flacon de 100 ml",
-   "remise": null,
-   "domaines": [
-    "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Rupture de stock",
-   "maj": "2026-11-25",
-   "nom": "Fluorouracile Pfizer 50 mg/ml, solution à diluer pour perfusion",
    "remise": null,
    "domaines": [
     "Oncologie/Radiothérapie"
@@ -564,15 +601,6 @@
    ]
   },
   {
-   "statut": "Remise à disposition",
-   "maj": "2026-11-13",
-   "nom": "Duloxétine 30 mg et 60 mg, gélules gastro-résistantes",
-   "remise": "2026-11-13",
-   "domaines": [
-    "Psychiatrie"
-   ]
-  },
-  {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-11-13",
    "nom": "Dipentum 250 mg, gélule",
@@ -719,15 +747,6 @@
    "remise": "2026-11-09",
    "domaines": [
     "Cardiologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-09",
-   "nom": "Pipéracilline Panpharma 4 g, poudre pour solution injectable (I.M., I.V.)",
-   "remise": null,
-   "domaines": [
-    "Infectiologie"
    ]
   },
   {
