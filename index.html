@@ -17,7 +17,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap">
 <style>
 /* Mise en page : appli de veille épurée dans les verts du logo.
-   En-tête compact (logo, date, 3 tuiles, Mes molécules), onglets Actus / Ruptures / Vaccins,
+   En-tête compact (logo, date, 3 tuiles, Mes molécules), onglets Actus / Ruptures / Vaccins / Bilans,
    une recherche par onglet avec filtres repliés, cartes sobres groupées par jour. */
 :root{
   --paper:#F3F7F5; --card:#FFFFFF; --chip:#E7EFEB; --ink:#10231C; --muted:#5B6D66; --rule:#E1E9E5;
@@ -220,6 +220,10 @@ h1 .w-news{color:var(--brand)}
 .reco p{margin:0;font-size:14.5px}
 .reco small{color:var(--muted)}
 
+/* Bilans : outil « bilan prévention » (bilan.html) dans un cadre qui défile seul */
+.bil{padding-top:10px}
+.bil iframe{display:block;width:100%;border:1px solid var(--rule);border-radius:var(--r);background:var(--card)}
+
 /* Pied de page */
 .sources{border-top:1px solid var(--rule);padding-block:16px 36px;font-size:12.5px;color:var(--muted);display:flex;gap:4px 14px;flex-wrap:wrap}
 .sources a{color:var(--muted);text-underline-offset:3px}
@@ -304,6 +308,7 @@ h1 .w-news{color:var(--brand)}
       <a class="tab" id="tabActu" href="#actualites">Actus</a>
       <a class="tab" id="tabDispo" href="#disponibilites">Ruptures <span class="n" id="dispoCount"></span></a>
       <a class="tab" id="tabVax" href="#vaccins">Vaccins</a>
+      <a class="tab" id="tabBilan" href="#bilans">Bilans</a>
     </nav>
 
     <div class="bar" id="actuBar" role="search" aria-label="Rechercher dans les actus">
@@ -344,6 +349,8 @@ h1 .w-news{color:var(--brand)}
   </section>
 
   <section id="vaccins" class="vx" hidden aria-label="Campagnes de vaccination"></section>
+
+  <section id="bilans" class="bil" hidden aria-label="Bilan de prévention"></section>
 
   <footer class="sources">
     <span>Sources :</span>
@@ -680,16 +687,31 @@ h1 .w-news{color:var(--brand)}
     box.replaceChildren(...cards,...(recos.length?[el("h2",{text:"Recommandations récentes"}),...recos]:[]));
   }
 
+  // ---------- Bilans ----------
+  // bilan.html (copie du dépôt bilanprevention) chargé à la première ouverture, dans un cadre
+  // à la hauteur de l'écran sous les onglets ; les réponses restent dans ce cadre tant que la page est ouverte.
+  function sizeBilan(){const f=$("bilans").querySelector("iframe");if(!f)return;
+    f.style.height=Math.max(420,window.innerHeight-document.querySelector(".sticky").offsetHeight-14)+"px"}
+  function openBilan(){
+    const box=$("bilans");
+    if(!box.firstChild)box.append(el("iframe",{src:"bilan.html?embed",title:"Bilan de prévention au comptoir"}));
+    sizeBilan();
+    requestAnimationFrame(()=>{const st=document.querySelector(".sticky");
+      const top=box.getBoundingClientRect().top+window.scrollY-st.offsetHeight;
+      if(Math.abs(window.scrollY-top)>2)window.scrollTo({top})});
+  }
+  window.addEventListener("resize",sizeBilan);
+
   // ---------- Navigation ----------
   function route(){
-    const h=location.hash,view=h==="#disponibilites"?"dispo":h==="#vaccins"?"vax":"actu";
+    const h=location.hash,view=h==="#disponibilites"?"dispo":h==="#vaccins"?"vax":h==="#bilans"?"bilan":"actu";
     $("feed").hidden=view!=="actu";$("actuBar").hidden=view!=="actu";$("stats").hidden=view!=="actu";
     $("dispo").hidden=view!=="dispo";$("dispoBar").hidden=view!=="dispo";
-    $("vaccins").hidden=view!=="vax";
-    for(const [id,v] of [["tabActu","actu"],["tabDispo","dispo"],["tabVax","vax"]]){const t=$(id);if(v===view)t.setAttribute("aria-current","page");else t.removeAttribute("aria-current")}
-    if(view==="dispo")renderDispo();if(view==="vax")renderVax();
+    $("vaccins").hidden=view!=="vax";$("bilans").hidden=view!=="bilan";
+    for(const [id,v] of [["tabActu","actu"],["tabDispo","dispo"],["tabVax","vax"],["tabBilan","bilan"]]){const t=$(id);if(v===view)t.setAttribute("aria-current","page");else t.removeAttribute("aria-current")}
+    if(view==="dispo")renderDispo();if(view==="vax")renderVax();if(view==="bilan")openBilan();
   }
-  window.addEventListener("hashchange",()=>{route();if(window.scrollY>contentTop())window.scrollTo({top:contentTop()})});
+  window.addEventListener("hashchange",()=>{route();if(location.hash==="#bilans")return;if(window.scrollY>contentTop())window.scrollTo({top:contentTop()})});
   function render(){renderChips();renderFeed();renderWatch()}
   function renderAll(){render();if(!$("dispo").hidden)renderDispo()}
 
