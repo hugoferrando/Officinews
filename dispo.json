@@ -1,7 +1,36 @@
 {
- "updatedAt": "2026-12-03T06:38:57+01:00",
+ "updatedAt": "2026-12-04T06:38:41+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Rupture de stock",
+   "maj": "2026-12-03",
+   "nom": "Tranxène 20 mg/2 ml, lyophilisat et solution",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-03",
+   "nom": "Celsior, solution pour conservation d'organes",
+   "remise": "2026-12-01",
+   "domaines": [
+    "Néphrologie",
+    "Pneumologie",
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-03",
+   "nom": "Apidra Solostar 100 unités/ml, solution injectable",
+   "remise": null,
+   "domaines": [
+    "Endocrinologie"
+   ]
+  },
   {
    "statut": "Rupture de stock",
    "maj": "2026-12-02",
@@ -12,9 +41,27 @@
    ]
   },
   {
+   "statut": "Rupture de stock",
+   "maj": "2026-12-02",
+   "nom": "Trandolapril 2 mg, gélule",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-02",
    "nom": "Pipéracilline Panpharma 4 g, poudre pour solution injectable (I.M., I.V.)",
+   "remise": null,
+   "domaines": [
+    "Infectiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-02",
+   "nom": "Pipéracilline Panpharma 4 g, poudre pour solution injectable",
    "remise": null,
    "domaines": [
     "Infectiologie"
@@ -33,6 +80,15 @@
    "statut": "Remise à disposition",
    "maj": "2026-12-02",
    "nom": "Duloxétine 30 mg et 60 mg, gélules gastro-résistantes",
+   "remise": "2026-11-13",
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-02",
+   "nom": "Duloxétine 30 mg et 60 mg, gélule gastro-résistante",
    "remise": "2026-11-13",
    "domaines": [
     "Psychiatrie"
@@ -73,15 +129,6 @@
    "remise": null,
    "domaines": [
     "Immunologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-12-01",
-   "nom": "Pipéracilline Panpharma 4 g, poudre pour solution injectable",
-   "remise": null,
-   "domaines": [
-    "Infectiologie"
    ]
   },
   {
@@ -2372,17 +2419,6 @@
    "remise": null,
    "domaines": [
     "Endocrinologie"
-   ]
-  },
-  {
-   "statut": "Rupture de stock",
-   "maj": "2025-03-13",
-   "nom": "Celsior, solution pour conservation d'organes",
-   "remise": null,
-   "domaines": [
-    "Néphrologie",
-    "Pneumologie",
-    "Cardiologie"
    ]
   },
   {

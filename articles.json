@@ -1,6 +1,131 @@
 {
- "updatedAt": "2026-12-03T06:38:57+01:00",
+ "updatedAt": "2026-12-04T06:38:28+01:00",
  "articles": [
+  {
+   "id": "ansm-furosemide-point-situation-dec",
+   "date": "2026-12-03",
+   "rank": 1,
+   "source": "ANSM",
+   "category": "Ruptures & tensions",
+   "title": "Furosémide 20 mg et 40 mg : nouveau point de situation",
+   "summary": "L'ANSM actualise la situation des tensions sur le furosémide et annonce de nouvelles présentations mises à disposition pour assurer la continuité des traitements.",
+   "comptoir": "Consulter les présentations disponibles et les prévisions de livraison avant de renvoyer un patient ; la dispensation à l'unité reste possible pour les spécialités concernées.",
+   "url": "https://ansm.sante.fr/actualites/furosemide-20-mg-et-40-mg-nouveau-point-de-situation",
+   "related": [
+    {
+     "label": "FSPF : présentations disponibles",
+     "url": "https://www.fspf.fr/tensions-dapprovisionnement-en-furosemide-les-presentations-disponibles/",
+     "source": "FSPF"
+    }
+   ],
+   "tags": [
+    "furosémide",
+    "tension",
+    "diurétique",
+    "importation"
+   ]
+  },
+  {
+   "id": "ansm-desogestrel-75-utilisation",
+   "date": "2026-12-03",
+   "rank": 2,
+   "source": "ANSM",
+   "category": "Pharmacovigilance",
+   "title": "Données d'utilisation de la pilule désogestrel 75 µg entre 2015 et 2025",
+   "summary": "L'ANSM publie une analyse de l'évolution de l'usage du désogestrel 75 µg sur dix ans, dans un contexte de surveillance du risque de méningiome des progestatifs.",
+   "comptoir": "Rien ne change à la dispensation : rappeler au besoin la conduite en cas de maux de tête inhabituels ou troubles visuels sous progestatif et orienter vers le médecin.",
+   "url": "https://ansm.sante.fr/actualites/donnees-dutilisation-de-la-pilule-desogestrel-75-ug-entre-2015-et-2025",
+   "related": [
+    {
+     "label": "Quotidien : analyse de l'évolution des prescriptions",
+     "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/desogestrel-75-mg-analyse-de-levolution-des-prescriptions",
+     "source": "Quotidien"
+    },
+    {
+     "label": "Moniteur : risque de méningiome sphéno-orbitaire",
+     "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/vigilances/contraception-progestative-quel-est-ce-risque-de-meningiome-spheno-orbitaire",
+     "source": "Moniteur"
+    }
+   ],
+   "tags": [
+    "désogestrel",
+    "contraception",
+    "méningiome",
+    "pharmaco-épidémiologie"
+   ]
+  },
+  {
+   "id": "has-flash-securite-meningites",
+   "date": "2026-12-03",
+   "rank": 3,
+   "source": "HAS",
+   "category": "Recommandations",
+   "title": "Flash Sécurité Patient – Erreurs de diagnostic des méningites bactériennes",
+   "summary": "La HAS diffuse un flash de sensibilisation sur les erreurs de diagnostic des méningites bactériennes, destiné aux professionnels de santé.",
+   "comptoir": "Face à fièvre avec raideur de nuque, maux de tête intenses ou purpura, ne pas conseiller d'attendre : orienter sans délai vers les urgences (15).",
+   "url": "https://www.has-sante.fr/jcms/p_4627083/fr/flash-securite-patient-erreurs-de-diagnostic-des-meningites-bacteriennes-faites-chauffer-vos-meninges-pour-sauver-les-leurs",
+   "tags": [
+    "méningite",
+    "diagnostic",
+    "sécurité patient"
+   ]
+  },
+  {
+   "id": "grippe-epidemie-decollage-dec",
+   "date": "2026-12-03",
+   "rank": 4,
+   "source": "Quotidien",
+   "category": "Vaccins",
+   "title": "Grippe saisonnière : les indicateurs d'épidémie décollent",
+   "summary": "Le bulletin hebdomadaire de Santé publique France montre une hausse de l'activité grippale dans la plupart des régions ; deux régions sont déjà en phase épidémique.",
+   "comptoir": "Proposer la vaccination grippe aux patients éligibles pas encore vaccinés, tant que la campagne est ouverte, et rappeler les gestes barrières.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/politique-de-sante/grippe-saisonniere-les-indicateurs-depidemie-decollent",
+   "related": [
+    {
+     "label": "Moniteur : la grippe passe en phase épidémique dans 2 régions",
+     "url": "https://www.lemoniteurdespharmacies.fr/nouvelles-missions/prevention/la-grippe-passe-en-phase-epidemique-dans-2-regions-le-covid-19-se-contente-de-progresser",
+     "source": "Moniteur"
+    }
+   ],
+   "tags": [
+    "grippe",
+    "épidémie",
+    "vaccination",
+    "Santé publique France"
+   ]
+  },
+  {
+   "id": "prescrire-liste-2027-quatre-medicaments",
+   "date": "2026-12-03",
+   "rank": 5,
+   "source": "Quotidien",
+   "category": "Pharmacovigilance",
+   "title": "Quatre médicaments considérés comme plus dangereux qu'utiles, selon Prescrire",
+   "summary": "Prescrire ajoute quatre médicaments à sa liste annuelle des produits jugés plus risqués que bénéfiques.",
+   "comptoir": "Aucune obligation réglementaire : rester vigilant sur le rapport bénéfice/risque lors de la dispensation et signaler tout effet indésirable.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/quatre-medicaments-consideres-comme-plus-dangereux-quutiles-selon-prescrire",
+   "tags": [
+    "Prescrire",
+    "bilan",
+    "rapport bénéfice-risque"
+   ]
+  },
+  {
+   "id": "plfss-2027-impasse",
+   "date": "2026-12-03",
+   "rank": 9,
+   "source": "Quotidien",
+   "category": "Profession",
+   "title": "Le budget de la Sécurité sociale en voie d'impasse",
+   "summary": "Les députés rejettent la version du Sénat du PLFSS 2027, ce qui fait craindre un blocage du budget.",
+   "comptoir": "Rien ne change pour l'instant à l'officine : suivre l'issue du texte avant d'anticiper mesures de remboursement ou de marge.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/le-budget-de-la-securite-sociale-en-voie-dimpasse",
+   "tags": [
+    "PLFSS",
+    "budget",
+    "Sécurité sociale"
+   ]
+  },
   {
    "id": "has-flash-securite-fers-injectables",
    "date": "2026-12-02",
