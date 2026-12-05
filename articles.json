@@ -1,6 +1,104 @@
 {
- "updatedAt": "2026-12-04T06:38:28+01:00",
+ "updatedAt": "2026-12-05T06:38:30+01:00",
  "articles": [
+  {
+   "id": "aide-medicale-etat-senat-budget-2027",
+   "date": "2026-12-04",
+   "rank": 1,
+   "source": "Quotidien",
+   "category": "Profession",
+   "title": "Le Sénat réduit le budget de l'Aide médicale d'État",
+   "summary": "Lors de l'examen du budget 2027, les sénateurs ont rogné l'enveloppe de l'AME le 3 décembre. Le Moniteur chiffre la baisse à 400 millions d'euros.",
+   "comptoir": "Rien ne change au comptoir pour l'instant : le texte n'est pas définitif et la prise en charge des patients à l'AME reste la même.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/politique-de-sante/le-senat-reduit-le-budget-de-laide-medicale-detat",
+   "related": [
+    {
+     "label": "Le Sénat rabote le budget de l'AME",
+     "url": "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/aide-medicale-detat-le-senat-rabote-le-budget-de-400-millions-deuros",
+     "source": "Moniteur"
+    }
+   ],
+   "tags": [
+    "AME",
+    "budget 2027",
+    "Sénat",
+    "profession"
+   ]
+  },
+  {
+   "id": "plfss-2027-commission-taxe-groupements",
+   "date": "2026-12-04",
+   "rank": 2,
+   "source": "Moniteur",
+   "category": "Réglementation",
+   "title": "PLFSS 2027 : la commission rétablit la taxe sur les groupements et écarte la DAU",
+   "summary": "Dans le projet de financement de la Sécurité sociale 2027, la commission remet en place la taxe visant les groupements de pharmacies et abandonne la DAU.",
+   "comptoir": "Aucune action immédiate : le texte peut encore évoluer, à suivre pour les effets sur les groupements et l'économie de l'officine.",
+   "url": "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/plfss-2027-la-commission-retablit-la-taxe-sur-les-groupements-et-ecarte-la-dau",
+   "tags": [
+    "PLFSS",
+    "groupements",
+    "DAU",
+    "économie"
+   ]
+  },
+  {
+   "id": "vyndaqel-cnam-dement-seuil-substitution",
+   "date": "2026-12-04",
+   "rank": 3,
+   "source": "Moniteur",
+   "category": "Profession",
+   "title": "Vyndaqel de Pfizer : l'Assurance maladie dément formellement l'existence d'un seuil de substitution de 20 %",
+   "summary": "La CNAM affirme qu'aucun seuil de substitution de 20 % n'existe pour le Vyndaqel, en réponse aux pressions dénoncées par des pharmaciens.",
+   "comptoir": "Pour les génériques du Vyndaqel, la substitution se fait selon les règles habituelles, sans seuil à respecter selon la CNAM.",
+   "url": "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/vyndaqel-de-pfizer-la-cnam-dement-formellement-lexistence-dun-seuil-de-substitution-de-20",
+   "tags": [
+    "Vyndaqel",
+    "générique",
+    "substitution",
+    "CNAM"
+   ]
+  },
+  {
+   "id": "calendrier-avent-black-friday-deontologie",
+   "date": "2026-12-04",
+   "rank": 4,
+   "source": "Quotidien",
+   "category": "Réglementation",
+   "title": "Calendrier de l'avent et offre de Black Friday : une pratique autorisée ?",
+   "summary": "L'article regarde si le Code de déontologie de mars 2026 permet ces promotions sur des produits du monopole pharmaceutique.",
+   "comptoir": "Avant toute opération promotionnelle de fin d'année, vérifier qu'elle respecte le nouveau Code de déontologie, surtout pour les produits du monopole.",
+   "url": "https://www.lequotidiendupharmacien.fr/gestion-de-lofficine/calendrier-de-lavent-et-offre-de-black-friday-une-pratique-autorisee",
+   "tags": [
+    "déontologie",
+    "promotion",
+    "monopole"
+   ]
+  },
+  {
+   "id": "plantes-noel-intoxication",
+   "date": "2026-12-04",
+   "rank": 5,
+   "source": "Quotidien",
+   "category": "Pharmacovigilance",
+   "title": "Plantes décoratives de Noël : attention à l'intoxication",
+   "summary": "L'Anses rappelle que certaines plantes d'ornement des fêtes peuvent provoquer des empoisonnements.",
+   "comptoir": "Pensez à rappeler aux familles de tenir ces plantes hors de portée des enfants et animaux, et d'appeler le centre antipoison en cas d'ingestion.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/plantes-decoratives-de-noel-attention-lintoxication",
+   "related": [
+    {
+     "label": "Les plantes de Noël qui peuvent intoxiquer",
+     "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/les-plantes-de-noel-qui-peuvent-intoxiquer-enfants-et-animaux",
+     "source": "Moniteur"
+    }
+   ],
+   "tags": [
+    "Anses",
+    "intoxication",
+    "Noël",
+    "conseil"
+   ]
+  },
   {
    "id": "ansm-furosemide-point-situation-dec",
    "date": "2026-12-03",
@@ -44,6 +142,11 @@
     {
      "label": "Moniteur : risque de méningiome sphéno-orbitaire",
      "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/vigilances/contraception-progestative-quel-est-ce-risque-de-meningiome-spheno-orbitaire",
+     "source": "Moniteur"
+    },
+    {
+     "label": "Désogestrel : près de 600 000 femmes sous traitement prolongé",
+     "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/desogestrel-pres-de-600-000-femmes-sous-traitement-prolonge-lenjeu-de-la-reevaluation",
      "source": "Moniteur"
     }
    ],

@@ -1,7 +1,90 @@
 {
- "updatedAt": "2026-12-04T06:38:41+01:00",
+ "updatedAt": "2026-12-05T06:38:46+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-04",
+   "nom": "Ropinirole Teva 0,25 mg, 0,50 mg 1 mg et 2 mg, comprimés pelliculés",
+   "remise": "2026-12-04",
+   "domaines": [
+    "Neurologie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-04",
+   "nom": "Nifédipine Viatris L.P. 30 mg, comprimé pelliculé à libération prolongée",
+   "remise": "2026-12-01",
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Rupture de stock",
+   "maj": "2026-12-04",
+   "nom": "Malocide 50 mg, comprimé pelliculé",
+   "remise": null,
+   "domaines": [
+    "Infectiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-04",
+   "nom": "Lévofolinate de calcium Zentiva 10 mg/ml et 25 mg/2,5 ml, solution injectable (IM/IV)",
+   "remise": null,
+   "domaines": [
+    "Oncologie/Radiothérapie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-04",
+   "nom": "Lutrelef 3,2 mg, poudre et solvant pour solution injectable",
+   "remise": null,
+   "domaines": [
+    "Gynécologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-04",
+   "nom": "Diprostene, suspension injectable en seringue pré-remplie",
+   "remise": null,
+   "domaines": [
+    "Dermatologie",
+    "ORL",
+    "Rhumatologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-04",
+   "nom": "Chlorhydrate d'oxybuprocaïne Thea 1,6 mg/0,4 ml, collyre en récipient unidose",
+   "remise": null,
+   "domaines": [
+    "Ophtalmologie"
+   ]
+  },
+  {
+   "statut": "Rupture de stock",
+   "maj": "2026-12-04",
+   "nom": "Azactam 1 g, poudre et solution pour usage parentéral",
+   "remise": null,
+   "domaines": [
+    "Infectiologie"
+   ]
+  },
+  {
+   "statut": "Rupture de stock",
+   "maj": "2026-12-03",
+   "nom": "Tranxène 20 mg/2 ml, lyophilisat et solution pour usage parentéral",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
   {
    "statut": "Rupture de stock",
    "maj": "2026-12-03",
@@ -20,6 +103,15 @@
     "Néphrologie",
     "Pneumologie",
     "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-03",
+   "nom": "Apidra solostar 100 unités/ml, solution injectable en stylo prérempli",
+   "remise": null,
+   "domaines": [
+    "Endocrinologie"
    ]
   },
   {
@@ -192,15 +284,6 @@
    "remise": null,
    "domaines": [
     "Ophtalmologie"
-   ]
-  },
-  {
-   "statut": "Rupture de stock",
-   "maj": "2026-11-27",
-   "nom": "Tranxène 20 mg/2 ml, lyophilisat et solution pour usage parentéral",
-   "remise": null,
-   "domaines": [
-    "Psychiatrie"
    ]
   },
   {
@@ -1445,15 +1528,6 @@
    ]
   },
   {
-   "statut": "Rupture de stock",
-   "maj": "2026-09-25",
-   "nom": "Malocide 50 mg, comprimé pelliculé",
-   "remise": null,
-   "domaines": [
-    "Infectiologie"
-   ]
-  },
-  {
    "statut": "Remise à disposition",
    "maj": "2026-09-25",
    "nom": "Glimezit 1000 mg, comprimé effervescent",
@@ -1877,15 +1951,6 @@
    "remise": null,
    "domaines": [
     "Endocrinologie"
-   ]
-  },
-  {
-   "statut": "Rupture de stock",
-   "maj": "2026-07-30",
-   "nom": "Azactam 1 g, poudre et solution pour usage parentéral",
-   "remise": null,
-   "domaines": [
-    "Infectiologie"
    ]
   },
   {
@@ -2437,15 +2502,6 @@
    "remise": null,
    "domaines": [
     "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2024-12-18",
-   "nom": "Lutrelef 3,2 mg, poudre et solvant pour solution injectable",
-   "remise": null,
-   "domaines": [
-    "Gynécologie"
    ]
   },
   {
