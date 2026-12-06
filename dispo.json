@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-05T06:38:46+01:00",
+ "updatedAt": "2026-12-06T06:38:31+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
   {
    "statut": "Remise à disposition",
    "maj": "2026-12-04",
-   "nom": "Ropinirole Teva 0,25 mg, 0,50 mg 1 mg et 2 mg, comprimés pelliculés",
+   "nom": "Ropinirole Teva 0,25 mg, 0,50 mg, 1 mg et 2 mg, comprimés pelliculés",
    "remise": "2026-12-04",
    "domaines": [
     "Neurologie"
@@ -41,10 +41,30 @@
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-04",
+   "nom": "Lévofolinate de calcium Zentiva 10 mg/ml et 25 mg/2,5 ml, solution injectable",
+   "remise": null,
+   "domaines": [
+    "Oncologie/Radiothérapie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-04",
    "nom": "Lutrelef 3,2 mg, poudre et solvant pour solution injectable",
    "remise": null,
    "domaines": [
     "Gynécologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-04",
+   "nom": "Diprostene, suspension injectable en seringue préremplie",
+   "remise": null,
+   "domaines": [
+    "Dermatologie",
+    "ORL",
+    "Rhumatologie"
    ]
   },
   {
@@ -1630,17 +1650,6 @@
    ]
   },
   {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-09-18",
-   "nom": "Diprostene, suspension injectable en seringue préremplie",
-   "remise": null,
-   "domaines": [
-    "Dermatologie",
-    "ORL",
-    "Rhumatologie"
-   ]
-  },
-  {
    "statut": "Remise à disposition",
    "maj": "2026-09-18",
    "nom": "Bendamustine Hikma 2,5 mg/ml, poudre pour solution à diluer",
@@ -1886,15 +1895,6 @@
    "remise": null,
    "domaines": [
     "Cardiologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-08-13",
-   "nom": "Lévofolinate de calcium Zentiva 10 mg/ml et 25 mg/2,5 ml, solution injectable",
-   "remise": null,
-   "domaines": [
-    "Oncologie/Radiothérapie"
    ]
   },
   {

@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-05T06:38:30+01:00",
+ "updatedAt": "2026-12-06T06:38:20+01:00",
  "articles": [
+  {
+   "id": "obgemsa-vibegron-hyperactivite-vesicale",
+   "date": "2026-12-05",
+   "rank": 1,
+   "source": "Moniteur",
+   "category": "Nouveaux médicaments",
+   "title": "Hyperactivité vésicale : Obgemsa arrive en pharmacie",
+   "summary": "Le vibégron (Obgemsa), nouveau traitement de l'hyperactivité vésicale, est disponible en officine, sans prise en charge par l'Assurance maladie pour l'instant.",
+   "comptoir": "Prévenir le patient que ce traitement n'est pas remboursé à ce jour et vérifier les traitements associés avant dispensation.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/fiches-medicaments/hyperactivite-vesicale-obgemsa-arrive-en-pharmacie",
+   "tags": [
+    "Obgemsa",
+    "vibégron",
+    "vessie",
+    "nouveau médicament"
+   ]
+  },
   {
    "id": "aide-medicale-etat-senat-budget-2027",
    "date": "2026-12-04",
