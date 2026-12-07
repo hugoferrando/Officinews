@@ -1,11 +1,20 @@
 {
- "updatedAt": "2026-12-06T06:38:31+01:00",
+ "updatedAt": "2026-12-07T06:38:48+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
   {
    "statut": "Remise à disposition",
    "maj": "2026-12-04",
    "nom": "Ropinirole Teva 0,25 mg, 0,50 mg, 1 mg et 2 mg, comprimés pelliculés",
+   "remise": "2026-12-04",
+   "domaines": [
+    "Neurologie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-04",
+   "nom": "Ropinirole Teva 0,25 mg, 0,50 mg, 1 mg et 2 mg, comprimé pelliculé",
    "remise": "2026-12-04",
    "domaines": [
     "Neurologie"
