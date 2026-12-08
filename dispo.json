@@ -1,7 +1,50 @@
 {
- "updatedAt": "2026-12-07T06:38:48+01:00",
+ "updatedAt": "2026-12-08T06:38:21+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-07",
+   "nom": "Spécialités à base de témozolomide",
+   "remise": null,
+   "domaines": []
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-07",
+   "nom": "Spécialités à base de furosémide 20 mg et 40 mg, comprimés",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-07",
+   "nom": "Nozinan 25 mg, comprimé pelliculé sécable",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-07",
+   "nom": "Nexviadyme 100 mg, poudre pour solution à diluer pour perfusion",
+   "remise": null,
+   "domaines": [
+    "Hépato-gastroentérologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-07",
+   "nom": "Diazépam Teva 5 mg, comprimé",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
   {
    "statut": "Remise à disposition",
    "maj": "2026-12-04",
@@ -327,15 +370,6 @@
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-11-27",
-   "nom": "Spécialités à base de furosémide 20 mg et 40 mg, comprimés",
-   "remise": null,
-   "domaines": [
-    "Cardiologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-27",
    "nom": "Spécialités à base de furosémide 20 mg et 40 mg, comprimé",
    "remise": null,
    "domaines": [
@@ -494,15 +528,6 @@
    "remise": null,
    "domaines": [
     "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-23",
-   "nom": "Nozinan 25 mg, comprimé pelliculé sécable",
-   "remise": null,
-   "domaines": [
-    "Psychiatrie"
    ]
   },
   {
@@ -978,15 +1003,6 @@
    "remise": "2026-11-03",
    "domaines": [
     "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-03",
-   "nom": "Diazépam Teva 5 mg, comprimé",
-   "remise": null,
-   "domaines": [
-    "Psychiatrie"
    ]
   },
   {
@@ -1788,15 +1804,6 @@
    ]
   },
   {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-08",
-   "nom": "Dépakote 250 mg, comprimé gastro-résistant",
-   "remise": "2026-09-08",
-   "domaines": [
-    "Psychiatrie"
-   ]
-  },
-  {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-09-07",
    "nom": "Nilemdo 180 mg, comprimé pelliculé",
@@ -1830,15 +1837,6 @@
    "remise": null,
    "domaines": [
     "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Rupture de stock",
-   "maj": "2026-09-01",
-   "nom": "Nexviadyme 100 mg, poudre pour solution à diluer pour perfusion",
-   "remise": null,
-   "domaines": [
-    "Hépato-gastroentérologie"
    ]
   },
   {

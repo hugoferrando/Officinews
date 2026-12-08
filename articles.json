@@ -1,6 +1,80 @@
 {
- "updatedAt": "2026-12-07T06:38:47+01:00",
+ "updatedAt": "2026-12-08T06:38:03+01:00",
  "articles": [
+  {
+   "id": "diphterie-nord-trois-cas",
+   "date": "2026-12-07",
+   "rank": 1,
+   "source": "Quotidien",
+   "category": "Vaccins",
+   "title": "Trois cas de diphtérie détectés dans le Nord, des mesures pour identifier les contacts",
+   "summary": "Trois cas de diphtérie sont pris en charge au CHU de Lille ; les autorités sanitaires régionales recherchent les personnes ayant été en contact avec eux.",
+   "comptoir": "Profitez des passages au comptoir pour vérifier le statut vaccinal DTP des patients, surtout dans les Hauts-de-France, et orienter vers le médecin en cas de rattrapage nécessaire.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/trois-cas-de-diphterie-detectes-dans-le-nord-des-mesures-pour-identifier-les-contacts",
+   "tags": [
+    "diphtérie",
+    "vaccination",
+    "Nord",
+    "contacts"
+   ]
+  },
+  {
+   "id": "vyndaqel-substituable-sauf-mention",
+   "date": "2026-12-07",
+   "rank": 2,
+   "source": "Quotidien",
+   "category": "Réglementation",
+   "title": "Vyndaqel : substituable sauf si mention écrite de non-substitution",
+   "summary": "Des délégués de Pfizer auraient fait pression sur des pharmaciens délivrant ce médicament à environ 17 000 patients ; l'article rappelle le cadre de la substitution.",
+   "comptoir": "Vyndaqel reste substituable sauf mention manuscrite « non substituable » du prescripteur : vérifiez l'ordonnance avant de délivrer un générique.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/vyndaqel-substituable-sauf-si-mention-ecrite-de-non-susbtitution",
+   "tags": [
+    "Vyndaqel",
+    "substitution",
+    "générique",
+    "Pfizer"
+   ]
+  },
+  {
+   "id": "fspf-rosp-2026-amelipro",
+   "date": "2026-12-07",
+   "rank": 3,
+   "source": "FSPF",
+   "category": "Profession",
+   "title": "ROSP 2026 : déclarez vos indicateurs sur amelipro dès maintenant, et au plus tard le 1er mars 2027",
+   "summary": "La déclaration des indicateurs de rémunération forfaitaire 2026 est ouverte sur amelipro du 1er décembre 2026 au 1er mars 2027.",
+   "comptoir": "Rien d'urgent côté patients : le titulaire peut déclarer les indicateurs sur amelipro avant le 1er mars 2027.",
+   "url": "https://www.fspf.fr/rosp-2026-declarez-vos-indicateurs-sur-amelipro-des-maintenant-et-au-plus-tard-le-1er-mars-2027/",
+   "related": [
+    {
+     "label": "Rosp : ouverture des déclarations",
+     "url": "https://www.lequotidiendupharmacien.fr/gestion-de-lofficine/rosp-ouverture-des-declarations-le-1er-decembre",
+     "source": "Quotidien"
+    }
+   ],
+   "tags": [
+    "ROSP",
+    "amelipro",
+    "rémunération"
+   ]
+  },
+  {
+   "id": "anapen-retour-pharmacies",
+   "date": "2026-12-07",
+   "rank": 4,
+   "source": "Moniteur",
+   "category": "Ruptures & tensions",
+   "title": "Allergies sévères : les stylos Anapen de retour dans les pharmacies",
+   "summary": "Les auto-injecteurs d'adrénaline Anapen sont de nouveau disponibles normalement en officine après les tensions d'approvisionnement depuis 2024.",
+   "comptoir": "Anapen peut de nouveau être commandé et délivré normalement ; rappelez la technique d'injection et la vérification des dates de péremption.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/allergies-severes-les-stylos-anapen-de-retour-dans-les-pharmacies",
+   "tags": [
+    "Anapen",
+    "adrénaline",
+    "remise à disposition"
+   ],
+   "approx": true
+  },
   {
    "id": "obgemsa-vibegron-hyperactivite-vesicale",
    "date": "2026-12-05",
