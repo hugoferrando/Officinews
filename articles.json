@@ -1,6 +1,57 @@
 {
- "updatedAt": "2026-12-08T06:38:03+01:00",
+ "updatedAt": "2026-12-09T06:38:14+01:00",
  "articles": [
+  {
+   "id": "valeur-point-plus-1-5",
+   "date": "2026-12-08",
+   "rank": 1,
+   "source": "Quotidien",
+   "category": "Profession",
+   "title": "+1,5 % pour la valeur du point",
+   "summary": "Les syndicats d'officine ont obtenu une revalorisation de 1,5 % de la valeur du point après plusieurs semaines de négociation.",
+   "comptoir": "Concerne les salaires conventionnels de l'équipe : l'employeur doit appliquer la nouvelle valeur selon les modalités de l'avenant.",
+   "url": "https://www.lequotidiendupharmacien.fr/gestion-de-lofficine/gestion-du-personnel/15-pour-la-valeur-du-point",
+   "tags": [
+    "valeur du point",
+    "convention collective",
+    "salaires",
+    "syndicats"
+   ]
+  },
+  {
+   "id": "mpox-mayotte-ars",
+   "date": "2026-12-08",
+   "rank": 2,
+   "source": "Quotidien",
+   "category": "Pharmacovigilance",
+   "title": "Mayotte : l'ARS alerte sur la circulation locale de la variole B",
+   "summary": "L'ARS signale 76 cas de mpox à Mayotte depuis janvier 2026, dont 20 sur les quatre dernières semaines.",
+   "comptoir": "Rien ne change pour l'officine métropolitaine ; pour un voyageur vers Mayotte, orienter vers son médecin pour la vaccination.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/mayotte-lars-alerte-sur-la-circulation-locale-de-la-variole-b",
+   "tags": [
+    "mpox",
+    "Mayotte",
+    "ARS",
+    "vaccination"
+   ]
+  },
+  {
+   "id": "daraxonrasib-rasonque-has",
+   "date": "2026-12-08",
+   "rank": 3,
+   "source": "Quotidien",
+   "category": "Nouveaux médicaments",
+   "title": "Cancer du pancréas : un nouveau traitement dans les mains de la HAS",
+   "summary": "Le laboratoire Revolution Medicines a déposé auprès de la HAS son dossier pour le daraxonrasib (Rasonque) dans le cancer du pancréas.",
+   "comptoir": "Rien ne change pour l'instant au comptoir : évaluation en cours, pas de disponibilité officinale à ce stade.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/cancer-du-pancreas-un-nouveau-traitement-dans-les-mains-de-la-has",
+   "tags": [
+    "daraxonrasib",
+    "Rasonque",
+    "HAS",
+    "cancer du pancréas"
+   ]
+  },
   {
    "id": "diphterie-nord-trois-cas",
    "date": "2026-12-07",

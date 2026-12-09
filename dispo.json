@@ -1,7 +1,16 @@
 {
- "updatedAt": "2026-12-08T06:38:21+01:00",
+ "updatedAt": "2026-12-09T06:38:24+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-08",
+   "nom": "Mytélase 10 mg, comprimé",
+   "remise": "2026-12-08",
+   "domaines": [
+    "Neurologie"
+   ]
+  },
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-07",
@@ -1546,15 +1555,6 @@
    ]
   },
   {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-09-30",
-   "nom": "Mytélase 10 mg, comprimé",
-   "remise": null,
-   "domaines": [
-    "Neurologie"
-   ]
-  },
-  {
    "statut": "Remise à disposition",
    "maj": "2026-09-29",
    "nom": "Métoprolol Sandoz 50 mg, comprimé",
@@ -1783,15 +1783,6 @@
    "remise": null,
    "domaines": [
     "Hépato-gastroentérologie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-09",
-   "nom": "Tadalafil Quiver 20 mg, comprimé pelliculé",
-   "remise": "2026-09-08",
-   "domaines": [
-    "Cardiologie"
    ]
   },
   {
