@@ -1,7 +1,79 @@
 {
- "updatedAt": "2026-12-09T06:38:24+01:00",
+ "updatedAt": "2026-12-10T06:38:43+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-09",
+   "nom": "Winrevair 60 mg, poudre et solvant pour solution injectable",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-09",
+   "nom": "Valproate de sodium Aguettant 400 mg/4 ml, solution injectable",
+   "remise": "2026-12-01",
+   "domaines": [
+    "Neurologie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-09",
+   "nom": "Rapamune 1 mg/ml, solution buvable",
+   "remise": "2026-12-08",
+   "domaines": [
+    "Immunologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-09",
+   "nom": "Palipéridone Teva, suspension injectable à libération prolongée",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-09",
+   "nom": "Isentress 400 mg, comprimé pelliculé",
+   "remise": null,
+   "domaines": [
+    "Infectiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-09",
+   "nom": "Clomipramine 75 mg, comprimé pelliculé sécable",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-09",
+   "nom": "Clomipramine 25 mg, comprimé pelliculé",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-09",
+   "nom": "Chibroxine 0,3 %, collyre en solution",
+   "remise": null,
+   "domaines": [
+    "Ophtalmologie"
+   ]
+  },
   {
    "statut": "Remise à disposition",
    "maj": "2026-12-08",
@@ -483,15 +555,6 @@
    "remise": null,
    "domaines": [
     "Endocrinologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-25",
-   "nom": "Rapamune 1 mg/ml, solution buvable",
-   "remise": null,
-   "domaines": [
-    "Immunologie"
    ]
   },
   {
@@ -1173,15 +1236,6 @@
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-10-23",
-   "nom": "Winrevair 60 mg, poudre et solvant pour solution injectable",
-   "remise": null,
-   "domaines": [
-    "Cardiologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-10-23",
    "nom": "Tarka LP 240 mg/2 mg, comprimé pelliculé à libération prolongée",
    "remise": null,
    "domaines": [
@@ -1627,15 +1681,6 @@
    "domaines": [
     "Dermatologie",
     "Infectiologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-09-18",
-   "nom": "Palipéridone Teva, suspension injectable à libération prolongée",
-   "remise": null,
-   "domaines": [
-    "Psychiatrie"
    ]
   },
   {
@@ -2108,15 +2153,6 @@
    "remise": null,
    "domaines": [
     "Psychiatrie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-06-15",
-   "nom": "Chibroxine 0,3 %, collyre en solution",
-   "remise": null,
-   "domaines": [
-    "Ophtalmologie"
    ]
   },
   {

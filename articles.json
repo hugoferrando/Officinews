@@ -1,6 +1,122 @@
 {
- "updatedAt": "2026-12-09T06:38:14+01:00",
+ "updatedAt": "2026-12-10T06:38:43+01:00",
  "articles": [
+  {
+   "id": "ansm-soumission-chimique-recos",
+   "date": "2026-12-10",
+   "rank": 1,
+   "source": "ANSM",
+   "category": "Pharmacovigilance",
+   "title": "L'ANSM publie des recommandations pour réduire le risque de soumission chimique",
+   "summary": "L'agence diffuse des recommandations destinées à limiter les risques de soumission chimique. Le contenu détaillé n'est pas encore repris ici.",
+   "comptoir": "Se tenir prêt à accueillir et orienter une personne qui craint avoir été droguée ; consulter les recommandations ANSM avant d'en parler à l'équipe.",
+   "url": "https://ansm.sante.fr/actualites/lansm-publie-des-recommandations-pour-reduire-le-risque-de-soumission-chimique",
+   "tags": [
+    "soumission chimique",
+    "ANSM",
+    "bon usage"
+   ]
+  },
+  {
+   "id": "has-vaccin-covid-mnexspike",
+   "date": "2026-12-09",
+   "rank": 2,
+   "source": "Quotidien",
+   "category": "Vaccins",
+   "title": "Un nouveau vaccin ARNm contre le Covid recommandé par la HAS",
+   "summary": "La HAS propose d'intégrer à la stratégie vaccinale le vaccin Covid à ARNm de Moderna, mNexspike.",
+   "comptoir": "Pas encore disponible au comptoir : attendre la publication officielle et la mise à disposition avant de le proposer.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/un-nouveau-vaccin-arnm-contre-le-covid-recommande-par-la-has",
+   "tags": [
+    "Covid-19",
+    "vaccin",
+    "ARNm",
+    "HAS"
+   ]
+  },
+  {
+   "id": "has-flash-securite-chirurgie-digestive",
+   "date": "2026-12-09",
+   "rank": 3,
+   "source": "HAS",
+   "category": "Recommandations",
+   "title": "Flash Sécurité Patient – Complications infectieuses en chirurgie digestive",
+   "summary": "La HAS publie un flash sécurité pour aider les équipes à repérer et signaler vite les infections après chirurgie digestive.",
+   "comptoir": "Rien ne change à l'officine ; face à un patient opéré avec fièvre ou douleur inhabituelle, l'orienter sans tarder vers son médecin ou l'hôpital.",
+   "url": "https://www.has-sante.fr/jcms/p_4621495/fr/flash-securite-patient-complications-infectieuses-en-chirurgie-digestive-reperer-partager-agir-sans-tarder",
+   "tags": [
+    "HAS",
+    "chirurgie",
+    "infection",
+    "sécurité patient"
+   ]
+  },
+  {
+   "id": "prescrire-13-medicaments-conseil",
+   "date": "2026-12-09",
+   "rank": 4,
+   "source": "Quotidien",
+   "category": "Pharmacovigilance",
+   "title": "Selon « Prescrire » : 13 médicaments conseils plus dangereux qu'utiles",
+   "summary": "Prescrire republie sa liste de 13 médicaments de conseil jugés plus risqués que bénéfiques.",
+   "comptoir": "Opinion d'une revue indépendante, pas une décision officielle : s'en servir pour réexaminer ses conseils, sans retirer de produit.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/selon-prescrire-13-medicaments-conseils-plus-dangereux-quutiles",
+   "tags": [
+    "Prescrire",
+    "conseil",
+    "effets indésirables"
+   ]
+  },
+  {
+   "id": "fspf-substitution-vyndaqel",
+   "date": "2026-12-09",
+   "rank": 5,
+   "source": "FSPF",
+   "category": "Profession",
+   "title": "Substitution du Vyndaqel",
+   "summary": "Le syndicat revient sur les conditions de substitution du Vyndaqel à l'officine.",
+   "comptoir": "Vérifier l'absence de mention de non-substitution sur l'ordonnance avant de substituer, comme pour les autres génériques.",
+   "url": "https://www.fspf.fr/substitution-du-vyndaqel/",
+   "tags": [
+    "Vyndaqel",
+    "substitution",
+    "FSPF"
+   ]
+  },
+  {
+   "id": "vocabria-apretude-non-substitution",
+   "date": "2026-12-09",
+   "rank": 6,
+   "source": "Moniteur",
+   "category": "Pharmacovigilance",
+   "title": "VIH : attention à ne pas substituer Vocabria et Apretude",
+   "summary": "Les deux spécialités partagent le même principe actif mais n'ont pas la même indication : risque de confusion à la dispensation.",
+   "comptoir": "Ne jamais échanger Vocabria et Apretude : contrôler la spécialité exacte prescrite.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/vih-attention-a-ne-pas-substituer-vocabria-et-apretude",
+   "tags": [
+    "VIH",
+    "Vocabria",
+    "Apretude",
+    "confusion"
+   ]
+  },
+  {
+   "id": "trod-autotests-enregistrement-2027",
+   "date": "2026-12-09",
+   "rank": 7,
+   "source": "Moniteur",
+   "category": "Réglementation",
+   "title": "Trod et autotests : ce que les pharmaciens devront enregistrer dès le 1er janvier 2027",
+   "summary": "Une obligation d'enregistrement des tests rapides et autotests s'appliquera à l'officine début 2027.",
+   "comptoir": "Anticiper l'organisation de l'enregistrement avant le 1er janvier 2027 et en informer l'équipe.",
+   "url": "https://www.lemoniteurdespharmacies.fr/nouvelles-missions/depistage/trod-et-autotests-ce-que-les-pharmaciens-devront-obligatoirement-enregistrer-des-le-1er-janvier-2027",
+   "tags": [
+    "Trod",
+    "autotests",
+    "2027",
+    "dépistage"
+   ]
+  },
   {
    "id": "valeur-point-plus-1-5",
    "date": "2026-12-08",
