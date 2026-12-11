@@ -1,7 +1,44 @@
 {
- "updatedAt": "2026-12-10T06:38:43+01:00",
+ "updatedAt": "2026-12-11T06:38:25+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-10",
+   "nom": "Yellox 0,9 mg/ml, collyre en solution",
+   "remise": "2026-12-10",
+   "domaines": [
+    "Ophtalmologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-10",
+   "nom": "Xurta 20 mg et 40 mg, gélule",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie",
+    "Neurologie"
+   ]
+  },
+  {
+   "statut": "Arrêt de commercialisation",
+   "maj": "2026-12-10",
+   "nom": "Emend 125 mg, poudre pour suspension buvable",
+   "remise": null,
+   "domaines": [
+    "Hépato-gastroentérologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-09",
+   "nom": "Winrevair 60mg, poudre et solvant pour solution injectable",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-09",
@@ -68,7 +105,7 @@
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-09",
-   "nom": "Chibroxine 0,3 %, collyre en solution",
+   "nom": "Chibroxine 0,3%, collyre en solution",
    "remise": null,
    "domaines": [
     "Ophtalmologie"
@@ -431,15 +468,6 @@
    ]
   },
   {
-   "statut": "Rupture de stock",
-   "maj": "2026-11-27",
-   "nom": "Yellox 0,9 mg/ml, collyre en solution",
-   "remise": null,
-   "domaines": [
-    "Ophtalmologie"
-   ]
-  },
-  {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-11-27",
    "nom": "Tamiflu 6 mg/ml, poudre pour suspension buvable",
@@ -537,15 +565,6 @@
    "remise": null,
    "domaines": [
     "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Arrêt de commercialisation",
-   "maj": "2026-11-26",
-   "nom": "Emend 125 mg, poudre pour suspension buvable",
-   "remise": null,
-   "domaines": [
-    "Hépato-gastroentérologie"
    ]
   },
   {

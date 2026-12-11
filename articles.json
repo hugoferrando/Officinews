@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T06:38:43+01:00",
+ "updatedAt": "2026-12-11T06:38:14+01:00",
  "articles": [
   {
    "id": "ansm-soumission-chimique-recos",
@@ -15,6 +15,139 @@
     "soumission chimique",
     "ANSM",
     "bon usage"
+   ],
+   "related": [
+    {
+     "label": "Soumission chimique : les laboratoires incités à prendre des mesures",
+     "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/soumission-chimique-les-laboratoires-incites-prendre-des-mesures",
+     "source": "Quotidien"
+    }
+   ]
+  },
+  {
+   "id": "yeytuo-lenacapavir-prep-has",
+   "date": "2026-12-10",
+   "rank": 1,
+   "source": "Quotidien",
+   "category": "Recommandations",
+   "title": "PrEP injectable : Yeytuo, deuxième traitement préventif du VIH recommandé par la HAS",
+   "summary": "La HAS soutient le remboursement du lénacapavir (Yeytuo) en prévention du VIH, deuxième option de PrEP injectable.",
+   "comptoir": "Pas de délivrance en ville pour l'instant : si un patient sous PrEP pose la question, expliquer que c'est une option à discuter avec son prescripteur.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/prep-injectable-yeytuo-deuxieme-traitement-preventif-du-vih-recommande-par-la-has",
+   "tags": [
+    "VIH",
+    "PrEP",
+    "lénacapavir",
+    "HAS"
+   ]
+  },
+  {
+   "id": "spf-grippe-covid-65-ans",
+   "date": "2026-12-10",
+   "rank": 2,
+   "source": "Quotidien",
+   "category": "Vaccins",
+   "title": "Grippe et Covid : Santé publique France appelle les 65 ans et plus à se vacciner sans attendre",
+   "summary": "La grippe est épidémique dans dix régions et les indicateurs Covid remontent : les 65 ans et plus sont invités à se vacciner rapidement.",
+   "comptoir": "Proposer la vaccination grippe et Covid à tout patient de 65 ans et plus qui passe au comptoir et ne l'a pas encore faite.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/grippe-et-covid-sante-publique-france-appelle-les-65-ans-et-plus-se-vacciner-sans-attendre",
+   "tags": [
+    "grippe",
+    "Covid-19",
+    "vaccination",
+    "65 ans"
+   ]
+  },
+  {
+   "id": "ansm-prolapsus-incontinence-dm",
+   "date": "2026-12-10",
+   "rank": 3,
+   "source": "ANSM",
+   "category": "Pharmacovigilance",
+   "title": "L'ANSM actualise les données de surveillance des dispositifs médicaux du traitement des prolapsus pelviens et de l'incontinence urinaire",
+   "summary": "L'agence met à jour ses chiffres de suivi des dispositifs implantés pour traiter le prolapsus et l'incontinence urinaire.",
+   "comptoir": "Rien ne change à la délivrance : pour une patiente inquiète après une pose, l'orienter vers son chirurgien et rappeler qu'un effet indésirable se déclare au portail de signalement.",
+   "url": "https://ansm.sante.fr/actualites/lansm-actualise-les-donnees-de-surveillance-des-dispositifs-medicaux-du-traitement-des-prolapsus-pelviens-et-de-lincontinence-urinaire",
+   "tags": [
+    "dispositifs médicaux",
+    "prolapsus",
+    "incontinence",
+    "matériovigilance"
+   ]
+  },
+  {
+   "id": "nozinan-25-tension-janvier-2027",
+   "date": "2026-12-10",
+   "approx": true,
+   "rank": 4,
+   "source": "Moniteur",
+   "category": "Ruptures & tensions",
+   "title": "Nozinan en tension : quelles alternatives proposer au comptoir ?",
+   "summary": "Une rupture de Nozinan 25 mg est attendue en janvier 2027 ; le laboratoire conseille d'anticiper avec une autre présentation ou une alternative.",
+   "comptoir": "Prévenir les patients concernés et leur prescripteur dès maintenant pour basculer sur une autre présentation avant la rupture.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/nozinan-en-tension-quelles-alternatives-proposer-au-comptoir",
+   "tags": [
+    "Nozinan",
+    "lévomépromazine",
+    "tension",
+    "alternatives"
+   ]
+  },
+  {
+   "id": "tadalafil-adcirca-tarif-unique",
+   "date": "2026-12-10",
+   "rank": 5,
+   "source": "Quotidien",
+   "category": "Réglementation",
+   "title": "Tadalafil : un tarif unifié imposé pour les génériques d'Adcirca",
+   "summary": "Un texte du Journal officiel fixe un prix unique pour le groupe des génériques du tadalafil 20 mg d'Adcirca.",
+   "comptoir": "Vérifier la tarification en logiciel avant de délivrer ces génériques ; sans dépassement de prix à prévoir, rien ne change pour le patient.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/tadalafil-un-tarif-unifie-impose-pour-les-generiques-dadcirca",
+   "tags": [
+    "tadalafil",
+    "générique",
+    "tarif",
+    "Journal officiel"
+   ]
+  },
+  {
+   "id": "cpts-igas-modele-inadapte",
+   "date": "2026-12-10",
+   "rank": 6,
+   "source": "Quotidien",
+   "category": "Profession",
+   "title": "Les CPTS, entre une forte intégration dans le système de santé et un modèle devenu inadapté",
+   "summary": "Un rapport de l'IGAS juge les CPTS bien installées mais leur modèle de moins en moins adapté, avec des critiques sur coûts et organisation.",
+   "comptoir": "Rien ne change pour l'instant : si l'officine adhère à une CPTS, suivre les suites du rapport avant toute décision.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/politique-de-sante/les-cpts-entre-une-forte-integration-dans-le-systeme-de-sante-et-un-modele-devenu-inadapte",
+   "tags": [
+    "CPTS",
+    "IGAS",
+    "profession"
+   ]
+  },
+  {
+   "id": "furosemide-importations-juin-2027",
+   "date": "2026-12-10",
+   "approx": true,
+   "rank": 7,
+   "source": "Moniteur",
+   "category": "Ruptures & tensions",
+   "title": "Furosémide : trois importations pour tenir jusqu'à fin juin 2027",
+   "summary": "Des spécialités importées d'Australie, de Belgique et du Royaume-Uni couvrent les tensions sur le furosémide en ville ; l'une d'elles peut être délivrée à l'unité.",
+   "comptoir": "Vérifier les conditions de délivrance des spécialités importées (notice en français, délivrance à l'unité pour Uremide 40) avant de dispenser.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-trois-importations-pour-tenir-jusqua-fin-juin-2027",
+   "tags": [
+    "furosémide",
+    "importation",
+    "tension"
+   ],
+   "related": [
+    {
+     "label": "Délivrance à l'unité de l'Uremide 40",
+     "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-la-delivrance-a-lunite-dune-specialite-importee-desormais-autorisee",
+     "source": "Moniteur"
+    }
    ]
   },
   {
@@ -115,6 +248,13 @@
     "autotests",
     "2027",
     "dépistage"
+   ],
+   "related": [
+    {
+     "label": "Ce qui change pour les Trod et les autotests au 1er janvier 2027",
+     "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/ce-qui-change-pour-les-trod-et-les-autotests-au-1er-janvier-2027",
+     "source": "Quotidien"
+    }
    ]
   },
   {
