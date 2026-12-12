@@ -1,6 +1,72 @@
 {
- "updatedAt": "2026-12-11T06:38:14+01:00",
+ "updatedAt": "2026-12-12T06:38:31+01:00",
  "articles": [
+  {
+   "id": "has-encephalite-tiques-vaccination",
+   "date": "2026-12-11",
+   "rank": 1,
+   "source": "Quotidien",
+   "category": "Vaccins",
+   "title": "Encéphalite à tiques : la vaccination recommandée pour les populations exposées",
+   "summary": "La HAS recommande pour la première fois une vaccination ciblée contre l'encéphalite à tiques, réservée aux personnes les plus exposées.",
+   "comptoir": "Rien ne change encore au comptoir : repérer les patients exposés (randonneurs, forestiers, zones endémiques) et attendre les précisions sur les modalités de vaccination.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/politique-de-sante/encephalite-tiques-la-vaccination-recommandee-pour-les-populations-exposees",
+   "tags": [
+    "vaccin",
+    "tiques",
+    "HAS",
+    "encéphalite"
+   ]
+  },
+  {
+   "id": "plfss-2027-article-10-groupements",
+   "date": "2026-12-11",
+   "rank": 2,
+   "source": "Quotidien",
+   "category": "Profession",
+   "title": "Article 10 : une contre-proposition de dernière minute des groupements coopératifs",
+   "summary": "Pendant l'examen du PLFSS 2027 par le 49-3, les groupements coopératifs proposent une alternative à l'article 10.",
+   "comptoir": "Rien à faire pour l'instant : suivre l'évolution du PLFSS 2027 qui peut toucher l'économie de l'officine.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/article-10-une-contre-proposition-de-derniere-minute-des-groupements-cooperatifs",
+   "tags": [
+    "PLFSS",
+    "article 10",
+    "groupements"
+   ]
+  },
+  {
+   "id": "decret-signalement-violences-soignants",
+   "date": "2026-12-11",
+   "rank": 3,
+   "source": "Quotidien",
+   "category": "Réglementation",
+   "title": "Un nouvel outil de signalement créé pour les professionnels de santé",
+   "summary": "Un décret du 10 décembre crée une plateforme nationale de coordination sur les violences subies par les soignants.",
+   "comptoir": "En cas d'agression ou d'incivilité grave à l'officine, penser à ce dispositif de signalement en plus du dépôt de plainte.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/un-nouvel-outil-de-signalement-cree-pour-les-professionnels-de-sante",
+   "tags": [
+    "violences",
+    "décret",
+    "signalement"
+   ]
+  },
+  {
+   "id": "grippe-epidemie-8-regions",
+   "date": "2026-12-11",
+   "rank": 6,
+   "source": "Moniteur",
+   "category": "Vaccins",
+   "title": "Grippe : l'épidémie gagne 8 nouvelles régions",
+   "summary": "L'épidémie de grippe s'étend à huit régions supplémentaires.",
+   "comptoir": "Poursuivre la proposition de vaccination aux personnes à risque et anticiper les besoins en antipyrétiques et antiviraux.",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/pathologies/grippe-lepidemie-gagne-8-nouvelles-regions",
+   "tags": [
+    "grippe",
+    "épidémie",
+    "vaccination"
+   ],
+   "approx": true
+  },
   {
    "id": "ansm-soumission-chimique-recos",
    "date": "2026-12-10",
