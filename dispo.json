@@ -1,7 +1,76 @@
 {
- "updatedAt": "2026-12-14T06:38:29+01:00",
+ "updatedAt": "2026-12-15T06:38:13+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-14",
+   "nom": "Méthylprednisolone Viatris 40 mg, poudre pour solution injectable (IM-IV)",
+   "remise": null,
+   "domaines": [
+    "Allergologie",
+    "ORL",
+    "Rhumatologie",
+    "Infectiologie",
+    "Neurologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-14",
+   "nom": "Mitomycine Substipharm 20 mg, poudre pour solution injectable/perfusion ou voie intravésicale",
+   "remise": null,
+   "domaines": [
+    "Oncologie/Radiothérapie"
+   ]
+  },
+  {
+   "statut": "Rupture de stock",
+   "maj": "2026-12-14",
+   "nom": "Microval, comprimé enrobé",
+   "remise": null,
+   "domaines": [
+    "Gynécologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-14",
+   "nom": "Foscarnet Kabi 24 mg/ml, solution pour perfusion",
+   "remise": null,
+   "domaines": [
+    "Immunologie"
+   ]
+  },
+  {
+   "statut": "Arrêt de commercialisation",
+   "maj": "2026-12-14",
+   "nom": "Digidot 80 mg, poudre pour solution pour perfusion (Digifab importation)",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Arrêt de commercialisation",
+   "maj": "2026-12-14",
+   "nom": "Cardiorythmine 50 mg/10 ml, solution injectable (importation de Gilurytmal 50 mg/10 ml, solution injectable)",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-14",
+   "nom": "Bétaméthasone Biogaran 0,05 %, crème",
+   "remise": null,
+   "domaines": [
+    "Dermatologie",
+    "ORL",
+    "Rhumatologie"
+   ]
+  },
   {
    "statut": "Remise à disposition",
    "maj": "2026-12-10",
@@ -619,15 +688,6 @@
    "remise": null,
    "domaines": [
     "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-23",
-   "nom": "Microval, comprimé enrobé",
-   "remise": null,
-   "domaines": [
-    "Gynécologie"
    ]
   },
   {
@@ -1793,24 +1853,6 @@
    "remise": null,
    "domaines": [
     "Ophtalmologie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-15",
-   "nom": "Gardénal 50 mg, comprimé",
-   "remise": "2026-09-15",
-   "domaines": [
-    "Neurologie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-15",
-   "nom": "Alepsal, comprimé",
-   "remise": "2026-09-15",
-   "domaines": [
-    "Neurologie"
    ]
   },
   {

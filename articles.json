@@ -1,6 +1,62 @@
 {
- "updatedAt": "2026-12-14T06:38:29+01:00",
+ "updatedAt": "2026-12-15T06:38:00+01:00",
  "articles": [
+  {
+   "id": "ansm-infections-respiratoires-produits-hivernaux",
+   "date": "2026-12-14",
+   "rank": 1,
+   "source": "ANSM",
+   "category": "Ruptures & tensions",
+   "title": "Infections respiratoires en hausse, la couverture des besoins en produits de santé hivernaux reste assurée",
+   "summary": "Face à la hausse des infections respiratoires, l'ANSM indique que les approvisionnements en produits de santé de saison devraient continuer à répondre à la demande.",
+   "comptoir": "Pas de restriction générale annoncée : vérifier la disponibilité produit par produit dans l'onglet Ruptures avant d'orienter le patient.",
+   "url": "https://ansm.sante.fr/actualites/infections-respiratoires-en-hausse-la-couverture-des-besoins-en-produits-de-sante-hivernaux-reste-assuree",
+   "tags": [
+    "infections respiratoires",
+    "hiver",
+    "disponibilité",
+    "ANSM"
+   ]
+  },
+  {
+   "id": "dqo-autoevaluation-31-decembre-2026",
+   "date": "2026-12-14",
+   "rank": 2,
+   "source": "FSPF",
+   "category": "Profession",
+   "title": "Démarche Qualité Officine : vous avez jusqu'au 31 décembre 2026 pour réaliser votre autoévaluation !",
+   "summary": "L'autoévaluation annuelle de la Démarche Qualité Officine doit être renseignée en ligne avant la fin décembre 2026.",
+   "comptoir": "Rappeler à l'équipe de remplir l'autoévaluation sur l'espace DQO avant le 31 décembre.",
+   "url": "https://www.fspf.fr/demarche-qualite-officine-vous-avez-jusquau-31-decembre-2026-pour-realiser-votre-autoevaluation/",
+   "related": [
+    {
+     "label": "Avez-vous rempli votre autoévaluation en ligne ?",
+     "url": "https://www.lequotidiendupharmacien.fr/gestion-de-lofficine/avez-vous-rempli-votre-autoevaluation-en-ligne",
+     "source": "Quotidien"
+    }
+   ],
+   "tags": [
+    "DQO",
+    "qualité",
+    "autoévaluation"
+   ]
+  },
+  {
+   "id": "bonbons-miel-liste-produits-pharmacie",
+   "date": "2026-12-14",
+   "rank": 3,
+   "source": "Quotidien",
+   "category": "Réglementation",
+   "title": "Peut-on encore vendre des bonbons au miel en pharmacie ?",
+   "summary": "Une liste révisée des produits autorisés à la vente en pharmacie pose la question du maintien des bonbons et pastilles au miel en rayon.",
+   "comptoir": "Vérifier la liste révisée des produits autorisés avant de réapprovisionner les bonbons au miel ; rien d'urgent à retirer sans confirmation.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/peut-encore-vendre-des-bonbons-au-miel-en-pharmacie",
+   "tags": [
+    "liste produits",
+    "parapharmacie",
+    "réglementation"
+   ]
+  },
   {
    "id": "has-encephalite-tiques-vaccination",
    "date": "2026-12-11",
