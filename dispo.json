@@ -1,7 +1,71 @@
 {
- "updatedAt": "2026-12-15T06:38:13+01:00",
+ "updatedAt": "2026-12-16T06:38:23+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-15",
+   "nom": "Trandolapril 4 mg, gélule",
+   "remise": "2026-12-04",
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-15",
+   "nom": "Trandolapril 2 mg, gélule",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-15",
+   "nom": "Rifamycine Chibret 1 000 000 UI/100 g, pommade ophtalmique",
+   "remise": null,
+   "domaines": [
+    "Ophtalmologie",
+    "Infectiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-15",
+   "nom": "Palipéridone BGR, suspension injectable à libération prolongée en seringue préremplie",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-15",
+   "nom": "Mydriaticum 0,5 pour cent, collyre",
+   "remise": null,
+   "domaines": [
+    "Ophtalmologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-15",
+   "nom": "Gentamicine Panpharma 80 mg, solution injectable",
+   "remise": null,
+   "domaines": [
+    "Infectiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-15",
+   "nom": "Amikacine Viatris 250 mg et 1 g, poudre pour solution injectable en flacon",
+   "remise": null,
+   "domaines": [
+    "Infectiologie"
+   ]
+  },
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-14",
@@ -54,7 +118,25 @@
   {
    "statut": "Arrêt de commercialisation",
    "maj": "2026-12-14",
+   "nom": "Digidot 80 mg, poudre pour solution pour perfusion",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Arrêt de commercialisation",
+   "maj": "2026-12-14",
    "nom": "Cardiorythmine 50 mg/10 ml, solution injectable (importation de Gilurytmal 50 mg/10 ml, solution injectable)",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Arrêt de commercialisation",
+   "maj": "2026-12-14",
+   "nom": "Cardiorythmine 50 mg/10 ml, solution injectable",
    "remise": null,
    "domaines": [
     "Cardiologie"
@@ -386,15 +468,6 @@
    "statut": "Rupture de stock",
    "maj": "2026-12-02",
    "nom": "Trandolapril 2 mg, gélules",
-   "remise": null,
-   "domaines": [
-    "Cardiologie"
-   ]
-  },
-  {
-   "statut": "Rupture de stock",
-   "maj": "2026-12-02",
-   "nom": "Trandolapril 2 mg, gélule",
    "remise": null,
    "domaines": [
     "Cardiologie"
@@ -1139,15 +1212,6 @@
    ]
   },
   {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-03",
-   "nom": "Mydriaticum 0,5 pour cent, collyre",
-   "remise": null,
-   "domaines": [
-    "Ophtalmologie"
-   ]
-  },
-  {
    "statut": "Remise à disposition",
    "maj": "2026-11-03",
    "nom": "Lonquex 6 mg/0,6 mL, solution injectable",
@@ -1173,15 +1237,6 @@
    "remise": null,
    "domaines": [
     "Infectiologie"
-   ]
-  },
-  {
-   "statut": "Arrêt de commercialisation",
-   "maj": "2026-11-02",
-   "nom": "Cardiorythmine 50 mg/10 ml, solution injectable",
-   "remise": null,
-   "domaines": [
-    "Cardiologie"
    ]
   },
   {
@@ -1337,16 +1392,6 @@
    "remise": null,
    "domaines": [
     "Neurologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-10-22",
-   "nom": "Rifamycine Chibret 1 000 000 UI/100 g, pommade ophtalmique",
-   "remise": null,
-   "domaines": [
-    "Ophtalmologie",
-    "Infectiologie"
    ]
   },
   {
@@ -1820,30 +1865,12 @@
    ]
   },
   {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-16",
-   "nom": "Trisenox 2 mg/ml, solution à diluer pour perfusion",
-   "remise": "2026-09-16",
-   "domaines": [
-    "Oncologie/Radiothérapie"
-   ]
-  },
-  {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-09-16",
    "nom": "Fluorouracile Accord 50 mg/ml, flacon de 100 ml",
    "remise": null,
    "domaines": [
     "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-16",
-   "nom": "Cufence 200 mg, gélule",
-   "remise": "2026-06-10",
-   "domaines": [
-    "Hépato-gastroentérologie"
    ]
   },
   {

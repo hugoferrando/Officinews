@@ -1,6 +1,86 @@
 {
- "updatedAt": "2026-12-15T06:38:00+01:00",
+ "updatedAt": "2026-12-16T06:38:23+01:00",
  "articles": [
+  {
+   "id": "has-sante-sexuelle-preconceptionnelle",
+   "date": "2026-12-15",
+   "rank": 1,
+   "source": "HAS",
+   "category": "Recommandations",
+   "title": "Santé sexuelle et reproductive : fertilité et santé globale, exploration d'une infertilité, consultation préconceptionnelle",
+   "summary": "La HAS complète ses recommandations sur la santé reproductive avec un volet sur la consultation préconceptionnelle et des repères pour repérer tôt une infertilité et orienter vers une prise en charge spécialisée.",
+   "comptoir": "Au comptoir, profiter d'une demande de contraception ou de conseil grossesse pour évoquer la préparation à la conception (acide folique, médicaments à risque) et orienter vers le médecin ou la sage-femme.",
+   "url": "https://www.has-sante.fr/jcms/p_3632767/fr/sante-sexuelle-et-reproductive-fertilite-et-sante-globale-exploration-d-une-infertilite-consultation-preconceptionnelle",
+   "related": [
+    {
+     "label": "Communiqué HAS",
+     "url": "https://www.has-sante.fr/jcms/p_4636431/fr/sante-sexuelle-et-reproductive-saisir-les-opportunites-pour-faciliter-le-dialogue",
+     "source": "HAS"
+    }
+   ],
+   "tags": [
+    "fertilité",
+    "préconceptionnel",
+    "grossesse",
+    "santé sexuelle"
+   ]
+  },
+  {
+   "id": "vyndaqel-rosp-malus",
+   "date": "2026-12-15",
+   "rank": 3,
+   "source": "Quotidien",
+   "category": "Réglementation",
+   "title": "Vyndaqel : un risque de malus sur la Rosp ?",
+   "summary": "L'article s'interroge sur l'impact possible de la substitution ou non du Vyndaqel sur les objectifs de la Rosp des pharmacies.",
+   "comptoir": "Avant de substituer le Vyndaqel, relire les règles de substitution rappelées par la FSPF et la presse pour ne pas pénaliser la pharmacie.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/vyndaqel-un-risque-de-malus-sur-la-rosp",
+   "related": [
+    {
+     "label": "Vyndaqel : quand éviter la substitution ?",
+     "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/vyndaqel-quand-faut-il-eviter-la-substitution",
+     "source": "Moniteur"
+    }
+   ],
+   "tags": [
+    "Vyndaqel",
+    "tafamidis",
+    "Rosp",
+    "substitution"
+   ]
+  },
+  {
+   "id": "anses-deodorants-effets-indesirables",
+   "date": "2026-12-15",
+   "rank": 4,
+   "source": "Quotidien",
+   "category": "Pharmacovigilance",
+   "title": "Déodorants et antitranspirants à l'origine de 212 déclarations d'effets indésirables",
+   "summary": "L'Anses signale, dans son bulletin des vigilances, plus de 200 déclarations d'effets indésirables liés aux déodorants et antitranspirants.",
+   "comptoir": "Face à une réaction cutanée après un déodorant, conseiller d'arrêter le produit et de déclarer l'effet indésirable.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/deodorants-et-antitranspirants-lorigine-de-212-declarations-deffets-indesirables",
+   "tags": [
+    "Anses",
+    "cosmétovigilance",
+    "déodorant"
+   ]
+  },
+  {
+   "id": "gardes-pistes-reforme",
+   "date": "2026-12-15",
+   "rank": 5,
+   "source": "Quotidien",
+   "category": "Profession",
+   "title": "Quelles pistes pour réformer les gardes ?",
+   "summary": "Deux syndicats réclament depuis 2023 une refonte du système des gardes d'officine ; l'article détaille les pistes de réforme.",
+   "comptoir": "Rien ne change pour l'instant sur les gardes : le sujet reste en discussion.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/quelles-pistes-pour-reformer-les-gardes",
+   "tags": [
+    "gardes",
+    "organisation",
+    "syndicats"
+   ]
+  },
   {
    "id": "ansm-infections-respiratoires-produits-hivernaux",
    "date": "2026-12-14",
@@ -353,6 +433,13 @@
     "Vocabria",
     "Apretude",
     "confusion"
+   ],
+   "related": [
+    {
+     "label": "Apretude et Vocabria ne sont pas interchangeables",
+     "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/apretude-et-vocabria-ne-sont-pas-interchangeables",
+     "source": "Quotidien"
+    }
    ]
   },
   {
