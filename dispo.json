@@ -1,7 +1,83 @@
 {
- "updatedAt": "2026-12-16T06:38:23+01:00",
+ "updatedAt": "2026-12-17T06:38:41+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-16",
+   "nom": "Zophren 2 mg/ml, solution injectable en ampoule",
+   "remise": null,
+   "domaines": [
+    "Hépato-gastroentérologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-16",
+   "nom": "Solumedrol 120 mg/2 mL, lyophilisat et solution pour usage parentéral",
+   "remise": null,
+   "domaines": [
+    "Allergologie",
+    "ORL",
+    "Infectiologie",
+    "Neurologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-16",
+   "nom": "Rispéridone 0,5 mg, 1 mg, 2 mg et 4 mg, comprimé orodispersible",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-16",
+   "nom": "Lamictal 2 mg, comprimé dispersible ou à croquer",
+   "remise": "2026-12-11",
+   "domaines": [
+    "Psychiatrie",
+    "Neurologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-16",
+   "nom": "Izalgi 500 mg/25 mg, gélule",
+   "remise": null,
+   "domaines": [
+    "Traitement de la douleur"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-16",
+   "nom": "Fluanxol 4 %, solution buvable",
+   "remise": "2026-12-16",
+   "domaines": [
+    "Neurologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-16",
+   "nom": "Capvaxive, solution injectable en seringue préremplie",
+   "remise": null,
+   "domaines": [
+    "Infectiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-16",
+   "nom": "Betneval 0,1 %, crème",
+   "remise": null,
+   "domaines": [
+    "Dermatologie"
+   ]
+  },
   {
    "statut": "Remise à disposition",
    "maj": "2026-12-15",
@@ -666,15 +742,6 @@
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-11-27",
-   "nom": "Fluanxol 4 %, solution buvable",
-   "remise": null,
-   "domaines": [
-    "Neurologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-27",
    "nom": "Endoxan 50 mg, comprimé enrobé",
    "remise": null,
    "domaines": [
@@ -897,15 +964,6 @@
    "remise": null,
    "domaines": [
     "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-19",
-   "nom": "Betneval 0,1 %, crème",
-   "remise": null,
-   "domaines": [
-    "Dermatologie"
    ]
   },
   {
@@ -1176,15 +1234,6 @@
    ]
   },
   {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-06",
-   "nom": "Zophren 2 mg/ml, solution injectable en ampoule",
-   "remise": null,
-   "domaines": [
-    "Hépato-gastroentérologie"
-   ]
-  },
-  {
    "statut": "Rupture de stock",
    "maj": "2026-11-05",
    "nom": "Lariam 250 mg, comprimé sécable",
@@ -1218,16 +1267,6 @@
    "remise": "2026-11-03",
    "domaines": [
     "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-02",
-   "nom": "Lamictal 2 mg, comprimé dispersible ou à croquer",
-   "remise": null,
-   "domaines": [
-    "Psychiatrie",
-    "Neurologie"
    ]
   },
   {
@@ -2277,15 +2316,6 @@
    "remise": null,
    "domaines": [
     "Cardiologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-05-22",
-   "nom": "Izalgi 500 mg/25 mg, gélule",
-   "remise": null,
-   "domaines": [
-    "Traitement de la douleur"
    ]
   },
   {

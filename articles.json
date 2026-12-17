@@ -1,6 +1,90 @@
 {
- "updatedAt": "2026-12-16T06:38:23+01:00",
+ "updatedAt": "2026-12-17T06:38:26+01:00",
  "articles": [
+  {
+   "id": "triple-epidemie-fetes-2027",
+   "date": "2026-12-16",
+   "rank": 1,
+   "source": "Quotidien",
+   "category": "Vaccins",
+   "title": "Grippe, covid, bronchiolite : une triple épidémie redoutée au lendemain des fêtes",
+   "summary": "Les autorités craignent une vague simultanée de grippe, de Covid-19 et de bronchiolite après les fêtes, qui pourrait mettre le système de soins sous tension.",
+   "comptoir": "Rappeler la vaccination grippe et Covid aux personnes éligibles qui ne l'ont pas faite et les gestes barrières avant les réunions de famille.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/grippe-covid-bronchiolite-une-triple-epidemie-redoutee-au-lendemain-des-fetes",
+   "tags": [
+    "grippe",
+    "covid",
+    "bronchiolite",
+    "épidémie"
+   ]
+  },
+  {
+   "id": "cannabis-medical-750-pharmacies",
+   "date": "2026-12-16",
+   "rank": 2,
+   "source": "Quotidien",
+   "category": "Réglementation",
+   "title": "Cannabis médical : près de 750 pharmacies désormais habilitées à participer à l'expérimentation",
+   "summary": "Environ 750 officines sont maintenant autorisées par l'ANSM à délivrer le cannabis à usage médical dans le cadre de l'expérimentation.",
+   "comptoir": "Si un patient demande où se procurer du cannabis médical, vérifier si votre officine est habilitée, sinon l'orienter vers une pharmacie participante.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/politique-de-sante/cannabis-medical-pres-de-750-pharmacies-desormais-habilitees-participer-lexperimentation",
+   "tags": [
+    "cannabis médical",
+    "expérimentation",
+    "ANSM"
+   ]
+  },
+  {
+   "id": "vicks-vaporub-35g-acces-direct",
+   "date": "2026-12-16",
+   "rank": 3,
+   "source": "Quotidien",
+   "category": "Réglementation",
+   "title": "Vicks Vaporub, pommade 35 g, en accès direct",
+   "summary": "La pommade Vicks Vaporub 35 g rejoint la liste de médication officinale et peut donc être placée en accès direct dans l'officine.",
+   "comptoir": "Vous pouvez désormais la placer devant le comptoir, tout en gardant le conseil d'usage et les contre-indications chez le jeune enfant.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/vicks-vaporub-pommade-35-g-en-acces-direct",
+   "tags": [
+    "médication officinale",
+    "accès direct",
+    "Vicks"
+   ]
+  },
+  {
+   "id": "moderna-mnexspike-has",
+   "date": "2026-12-16",
+   "rank": 4,
+   "source": "Moniteur",
+   "category": "Vaccins",
+   "title": "Covid-19 : la HAS anticipe l'arrivée d'un nouveau vaccin de Moderna",
+   "summary": "La HAS précise la place du vaccin à ARNm mNexspike dans la stratégie vaccinale avant son éventuelle commercialisation en France.",
+   "comptoir": "Rien ne change pour l'instant : le vaccin n'est pas encore disponible en officine.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/recherche-et-innovation/covid-19-la-has-anticipe-larrivee-dun-nouveau-vaccin-de-moderna",
+   "tags": [
+    "Covid-19",
+    "Moderna",
+    "HAS",
+    "ARNm"
+   ],
+   "approx": true
+  },
+  {
+   "id": "alhemo-concizumab-points-cles",
+   "date": "2026-12-16",
+   "rank": 5,
+   "source": "Moniteur",
+   "category": "Nouveaux médicaments",
+   "title": "Hémophilie : 5 points clés sur Alhemo",
+   "summary": "Le concizumab, anticorps anti-TFPI, est indiqué dès 12 ans mais remboursé seulement dans l'hémophilie B avec inhibiteurs.",
+   "comptoir": "Médicament de dispensation spécifique : vérifier le circuit de délivrance et l'éligibilité au remboursement avant de commander.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/fiches-medicaments/hemophilie-5-points-cles-sur-alhemo",
+   "tags": [
+    "hémophilie",
+    "concizumab",
+    "Alhemo"
+   ],
+   "approx": true
+  },
   {
    "id": "has-sante-sexuelle-preconceptionnelle",
    "date": "2026-12-15",
