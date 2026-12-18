@@ -1,6 +1,122 @@
 {
- "updatedAt": "2026-12-17T06:38:26+01:00",
+ "updatedAt": "2026-12-18T06:38:14+01:00",
  "articles": [
+  {
+   "id": "ansm-furosemide-point-17-dec",
+   "date": "2026-12-17",
+   "rank": 1,
+   "source": "ANSM",
+   "category": "Ruptures & tensions",
+   "title": "Tensions en furosémide : nouveau point sur la situation",
+   "summary": "L'ANSM publie un nouveau point sur les tensions d'approvisionnement en furosémide, suite de son suivi régulier de cette rupture.",
+   "comptoir": "Continuer à appliquer les mesures déjà en place (dispensation à l'unité, préparations magistrales, importations) et consulter la page ANSM pour les consignes à jour.",
+   "url": "https://ansm.sante.fr/actualites/tensions-en-furosemide-nouveau-point-sur-la-situation",
+   "tags": [
+    "furosémide",
+    "tension",
+    "ANSM",
+    "diurétique"
+   ]
+  },
+  {
+   "id": "orforglipron-feu-vert-europe",
+   "date": "2026-12-17",
+   "rank": 2,
+   "source": "Quotidien",
+   "category": "Nouveaux médicaments",
+   "title": "Orforglipron : la Commission européenne donne son feu vert",
+   "summary": "Lilly obtient l'autorisation européenne pour l'orforglipron, une molécule destinée au diabète et à l'obésité.",
+   "comptoir": "Rien ne change au comptoir pour l'instant : pas de disponibilité ni de remboursement annoncés, mais des questions de patients sont à prévoir.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/orforglipron-la-commission-europeenne-donne-son-feu-vert",
+   "tags": [
+    "orforglipron",
+    "obésité",
+    "diabète",
+    "AMM"
+   ]
+  },
+  {
+   "id": "zoladex-deremboursement-patients",
+   "date": "2026-12-17",
+   "rank": 3,
+   "source": "Quotidien",
+   "category": "Profession",
+   "title": "Zoladex déremboursé : les pharmaciens face aux inquiétudes des patients",
+   "summary": "Le déremboursement de Zoladex suscite des inquiétudes chez les patients, que les équipes officinales doivent accompagner.",
+   "comptoir": "Rassurer et expliquer le changement de prise en charge aux patients concernés, et les orienter vers leur prescripteur ou leur mutuelle si besoin.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/zoladex-derembourse-les-pharmaciens-face-aux-inquietudes-des-patients",
+   "tags": [
+    "Zoladex",
+    "déremboursement",
+    "oncologie"
+   ]
+  },
+  {
+   "id": "fspf-avenant-3-negociations",
+   "date": "2026-12-17",
+   "rank": 4,
+   "source": "FSPF",
+   "category": "Profession",
+   "title": "Négociations conventionnelles : l'avenant 3 au cœur des échanges",
+   "summary": "Nouvelle réunion avec l'Assurance maladie sur l'avenant n° 3 à la convention pharmaceutique ; la FSPF réagit à l'issue des échanges.",
+   "comptoir": "Rien ne change pour l'instant à l'officine : l'avenant n'est pas finalisé.",
+   "url": "https://www.fspf.fr/negociations-conventionnelles-lavenant-3-au-coeur-des-echanges/",
+   "tags": [
+    "convention",
+    "avenant 3",
+    "FSPF"
+   ]
+  },
+  {
+   "id": "fspf-taux-remboursement-janvier-2027",
+   "date": "2026-12-17",
+   "rank": 5,
+   "source": "FSPF",
+   "category": "Réglementation",
+   "title": "Nouveaux taux de remboursement au 1er janvier : les pharmaciens attendent toujours",
+   "summary": "À deux semaines de l'échéance, les arrêtés fixant les nouveaux taux de remboursement de 2027 ne sont toujours pas parus, ce qui inquiète la profession.",
+   "comptoir": "Surveiller la parution des arrêtés avant le 1er janvier et préparer l'information des patients sur d'éventuelles baisses de prise en charge.",
+   "url": "https://www.fspf.fr/nouveaux-taux-de-remboursement-au-1er-janvier-les-pharmaciens-attendent-toujours/",
+   "tags": [
+    "remboursement",
+    "2027",
+    "arrêtés"
+   ]
+  },
+  {
+   "id": "has-bilans-thyroidiens",
+   "date": "2026-12-17",
+   "rank": 6,
+   "source": "HAS",
+   "category": "Recommandations",
+   "title": "Dysthyroïdies : des bilans thyroïdiens désormais réalisés de manière plus pertinente",
+   "summary": "Une étude montre que les pratiques de biologie pour les bilans thyroïdiens de l'adulte ont évolué dans le sens des recommandations HAS.",
+   "comptoir": "Rien ne change pour l'officine : utile à savoir si un patient s'interroge sur la nature des analyses thyroïdiennes prescrites.",
+   "url": "https://www.has-sante.fr/jcms/p_4639265/fr/dysthyroidies-des-bilans-thyroidiens-desormais-realises-de-maniere-plus-pertinente",
+   "tags": [
+    "thyroïde",
+    "biologie",
+    "HAS"
+   ]
+  },
+  {
+   "id": "capvaxive-vaccins-italiens",
+   "date": "2026-12-17",
+   "rank": 7,
+   "source": "Moniteur",
+   "category": "Vaccins",
+   "title": "Capvaxive : des vaccins italiens arrivent en officine",
+   "summary": "Des seringues initialement destinées à l'Italie sont exceptionnellement mises à disposition en France pour pallier les tensions sur ce vaccin.",
+   "comptoir": "Vérifier la présentation reçue (conditionnement italien) avant de délivrer et suivre les consignes de commande indiquées par le grossiste.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine",
+   "tags": [
+    "Capvaxive",
+    "pneumocoque",
+    "tension",
+    "vaccin"
+   ],
+   "approx": true
+  },
   {
    "id": "triple-epidemie-fetes-2027",
    "date": "2026-12-16",

@@ -1,7 +1,52 @@
 {
- "updatedAt": "2026-12-17T06:38:41+01:00",
+ "updatedAt": "2026-12-18T06:38:14+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-17",
+   "nom": "Spécialités à base de Venlafaxine LP 37,5 mg et LP 75 mg, gélule à libération prolongée",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-17",
+   "nom": "Plaquenil 200 mg, comprimé pelliculé",
+   "remise": "2026-12-17",
+   "domaines": [
+    "Immunologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-17",
+   "nom": "Kaleorid LP 600 mg et 1000 mg, comprimé à libération prolongée",
+   "remise": null,
+   "domaines": [
+    "Hépato-gastroentérologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-17",
+   "nom": "Fluorouracile Accord 50 mg/ml, solution à diluer pour perfusion, flacon de 100 ml",
+   "remise": null,
+   "domaines": [
+    "Oncologie/Radiothérapie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-16",
+   "nom": "Zophren 2 mg/ml, solution injectable en ampoule (IV)",
+   "remise": null,
+   "domaines": [
+    "Hépato-gastroentérologie"
+   ]
+  },
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-16",
@@ -625,15 +670,6 @@
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-01",
-   "nom": "Plaquenil 200 mg, comprimé pelliculé",
-   "remise": null,
-   "domaines": [
-    "Immunologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-12-01",
    "nom": "Mysoline 250 mg, comprimé sécable",
    "remise": null,
    "domaines": [
@@ -756,15 +792,6 @@
    "remise": null,
    "domaines": [
     "Ophtalmologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-26",
-   "nom": "Fluorouracile Accord 50 mg/ml, solution à diluer pour perfusion, flacon de 100 ml",
-   "remise": null,
-   "domaines": [
-    "Oncologie/Radiothérapie"
    ]
   },
   {
@@ -1222,15 +1249,6 @@
    "remise": null,
    "domaines": [
     "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-06",
-   "nom": "Zophren 2 mg/ml, solution injectable en ampoule (IV)",
-   "remise": null,
-   "domaines": [
-    "Hépato-gastroentérologie"
    ]
   },
   {
@@ -1847,48 +1865,12 @@
    ]
   },
   {
-   "statut": "Arrêt de commercialisation",
-   "maj": "2026-09-18",
-   "nom": "Palipéridone Biogaran, suspension injectable à libération prolongée",
-   "remise": null,
-   "domaines": [
-    "Psychiatrie"
-   ]
-  },
-  {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-09-18",
    "nom": "Palipéridone BGR, suspension injectable à libération prolongée",
    "remise": null,
    "domaines": [
     "Psychiatrie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-18",
-   "nom": "Levmentin 1 g/200 mg, poudre pour solution injectable/pour perfusion",
-   "remise": "2026-09-18",
-   "domaines": [
-    "Infectiologie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-18",
-   "nom": "Furosémide Zentiva 500 mg, comprimé sécable",
-   "remise": "2026-05-21",
-   "domaines": [
-    "Néphrologie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-18",
-   "nom": "Bendamustine Hikma 2,5 mg/ml, poudre pour solution à diluer",
-   "remise": "2026-08-31",
-   "domaines": [
-    "Oncologie/Radiothérapie"
    ]
   },
   {
