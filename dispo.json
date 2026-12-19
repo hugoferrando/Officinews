@@ -1,7 +1,34 @@
 {
- "updatedAt": "2026-12-18T06:38:14+01:00",
+ "updatedAt": "2026-12-19T06:38:26+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Rupture de stock",
+   "maj": "2026-12-18",
+   "nom": "Xarelto 1 mg/mL, granulés pour suspension buvable",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-18",
+   "nom": "Olanzapine 20 mg, comprimé orodispersible",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-17",
+   "nom": "Venlafaxine LP 37,5 mg et 75 mg, gélule à libération prolongée",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-17",
@@ -33,6 +60,15 @@
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-17",
    "nom": "Fluorouracile Accord 50 mg/ml, solution à diluer pour perfusion, flacon de 100 ml",
+   "remise": null,
+   "domaines": [
+    "Oncologie/Radiothérapie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-17",
+   "nom": "Fluorouracile Accord 50 mg/ml, solution à diluer pour perfusion",
    "remise": null,
    "domaines": [
     "Oncologie/Radiothérapie"
@@ -679,15 +715,6 @@
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-11-30",
-   "nom": "Xarelto 1 mg/ml, granulés pour suspension buvable",
-   "remise": null,
-   "domaines": [
-    "Cardiologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-30",
    "nom": "Rythmol 300 mg, comprimé pelliculé sécable",
    "remise": null,
    "domaines": [
@@ -792,15 +819,6 @@
    "remise": null,
    "domaines": [
     "Ophtalmologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-26",
-   "nom": "Fluorouracile Accord 50 mg/ml, solution à diluer pour perfusion",
-   "remise": null,
-   "domaines": [
-    "Oncologie/Radiothérapie"
    ]
   },
   {

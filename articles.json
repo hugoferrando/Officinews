@@ -1,6 +1,121 @@
 {
- "updatedAt": "2026-12-18T06:38:14+01:00",
+ "updatedAt": "2026-12-19T06:38:26+01:00",
  "articles": [
+  {
+   "id": "plfss-2027-adopte-definitivement",
+   "date": "2026-12-18",
+   "rank": 1,
+   "source": "Quotidien",
+   "category": "Réglementation",
+   "title": "Groupements, DAU, DPC... : le PLFSS \"définitivement adopté\"",
+   "summary": "Le PLFSS 2027 est définitivement adopté après deux mois de débats, avec des mesures touchant notamment les groupements, la dispensation à l'unité et le DPC.",
+   "comptoir": "Rien ne change immédiatement au comptoir : les mesures s'appliqueront via des textes d'application à suivre.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/groupements-dau-dpc-le-plfss-definitivement-adopte",
+   "tags": [
+    "PLFSS",
+    "groupements",
+    "DPC",
+    "dispensation à l'unité"
+   ]
+  },
+  {
+   "id": "has-rasonque-acces-precoce",
+   "date": "2026-12-18",
+   "rank": 2,
+   "source": "HAS",
+   "category": "Nouveaux médicaments",
+   "title": "Cancer du pancréas : la HAS appelle le laboratoire à solliciter sans délai un accès précoce au Rasonque®",
+   "summary": "La HAS demande au laboratoire de déposer rapidement une demande d'accès précoce pour Rasonque dans le cancer du pancréas.",
+   "comptoir": "Rien ne change à l'officine pour l'instant : le médicament n'est pas encore disponible en accès précoce.",
+   "url": "https://www.has-sante.fr/jcms/p_4641632/fr/cancer-du-pancreas-la-has-appelle-le-laboratoire-a-solliciter-sans-delai-un-acces-precoce-au-rasonque",
+   "tags": [
+    "Rasonque",
+    "pancréas",
+    "accès précoce",
+    "oncologie"
+   ]
+  },
+  {
+   "id": "preparateurs-diplomes-etrangers-arretes",
+   "date": "2026-12-18",
+   "rank": 3,
+   "source": "Quotidien",
+   "category": "Profession",
+   "title": "Préparateurs en pharmacie : un arrêté encadre la reconnaissance des diplômes étrangers",
+   "summary": "Deux arrêtés au Journal officiel fixent les conditions d'exercice en France des préparateurs formés à l'étranger.",
+   "comptoir": "Utile si vous recrutez un préparateur diplômé hors de France : vérifier les conditions fixées par les arrêtés.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/preparateurs-en-pharmacie-un-arrete-encadre-la-reconnaissance-des-diplomes-etrangers",
+   "tags": [
+    "préparateurs",
+    "diplômes étrangers",
+    "arrêté"
+   ]
+  },
+  {
+   "id": "vyndaqel-baisse-prix-25",
+   "date": "2026-12-18",
+   "rank": 4,
+   "source": "Quotidien",
+   "category": "Réglementation",
+   "title": "Vyndaqel : une baisse de prix de 25 %, mais quelles économies réelles ?",
+   "summary": "Le prix de Vyndaqel baisse au 1er janvier ; l'article s'interroge sur l'ampleur réelle des économies pour l'Assurance maladie.",
+   "comptoir": "Prévoir la mise à jour des prix au 1er janvier ; rien à changer dans la délivrance.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/vyndaqel-une-baisse-de-prix-de-25-mais-quelles-economies-reelles",
+   "tags": [
+    "Vyndaqel",
+    "prix",
+    "tafamidis"
+   ]
+  },
+  {
+   "id": "baisse-remboursements-janvier-textes-attendus",
+   "date": "2026-12-18",
+   "rank": 5,
+   "source": "Quotidien",
+   "category": "Réglementation",
+   "title": "Baisse des remboursements au 1er janvier : les textes définitifs toujours pas publiés",
+   "summary": "À deux semaines de l'échéance, les textes fixant les nouveaux taux de remboursement ne sont toujours pas parus.",
+   "comptoir": "Informer les patients concernés avec prudence tant que les taux définitifs ne sont pas publiés.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/baisse-des-remboursements-au-1er-janvier-les-textes-definitifs-toujours-pas-publies",
+   "tags": [
+    "remboursement",
+    "1er janvier",
+    "taux"
+   ]
+  },
+  {
+   "id": "fspf-accord-salaires-officine",
+   "date": "2026-12-18",
+   "rank": 6,
+   "source": "FSPF",
+   "category": "Profession",
+   "title": "Dialogue social en Pharmacie d'officine : conclusion d'un accord de salaires",
+   "summary": "Après plusieurs réunions infructueuses, la commission paritaire de la branche a conclu un accord sur les salaires.",
+   "comptoir": "Titulaires : surveiller l'extension de l'accord et son impact sur les grilles de salaires de l'équipe.",
+   "url": "https://www.fspf.fr/dialogue-social-en-pharmacie-dofficine-conclusion-dun-accord-de-salaires/",
+   "tags": [
+    "salaires",
+    "convention collective",
+    "branche"
+   ]
+  },
+  {
+   "id": "ruptures-ansm-18-dec-olanzapine-xarelto",
+   "date": "2026-12-18",
+   "rank": 7,
+   "source": "ANSM",
+   "category": "Ruptures & tensions",
+   "title": "Olanzapine orodispersible 20 mg en tension, Xarelto 1 mg/mL granulés en rupture",
+   "summary": "La liste ANSM signale une tension sur l'olanzapine 20 mg orodispersible et une rupture de Xarelto granulés pour suspension buvable.",
+   "comptoir": "Anticiper avec le prescripteur une alternative pour l'olanzapine et pour les enfants sous Xarelto granulés.",
+   "url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+   "tags": [
+    "olanzapine",
+    "Xarelto",
+    "rupture",
+    "tension"
+   ]
+  },
   {
    "id": "ansm-furosemide-point-17-dec",
    "date": "2026-12-17",
