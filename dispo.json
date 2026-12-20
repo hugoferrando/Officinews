@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T06:38:20+01:00",
+ "updatedAt": "2026-12-20T06:38:31+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
   {
@@ -12,7 +12,7 @@
    ]
   },
   {
-   "statut": "Rupture de stock",
+   "statut": "Tension d'approvisionnement",
    "maj": "2026-12-18",
    "nom": "Olanzapine 20 mg, comprimé orodispersible",
    "remise": null,
