@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-19T06:38:26+01:00",
+ "updatedAt": "2026-12-20T06:38:09+01:00",
  "articles": [
+  {
+   "id": "venlafaxine-tension-retour-s1-2027",
+   "date": "2026-12-19",
+   "rank": 1,
+   "source": "Moniteur",
+   "category": "Ruptures & tensions",
+   "title": "Venlafaxine : retour à la normale attendu au premier semestre 2027",
+   "summary": "La tension sur certaines gélules de venlafaxine à libération prolongée se prolonge ; une remise à disposition normale est annoncée pour le premier semestre 2027.",
+   "comptoir": "Anticiper les renouvellements de venlafaxine LP, vérifier les dosages disponibles chez le grossiste et contacter le prescripteur avant toute substitution ; ne jamais interrompre brutalement le traitement.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/venlafaxine-retour-a-la-normale-attendu-au-premier-semestre-2027",
+   "tags": [
+    "venlafaxine",
+    "tension",
+    "antidépresseur",
+    "approvisionnement"
+   ],
+   "approx": true
+  },
   {
    "id": "plfss-2027-adopte-definitivement",
    "date": "2026-12-18",
@@ -131,6 +149,13 @@
     "tension",
     "ANSM",
     "diurétique"
+   ],
+   "related": [
+    {
+     "label": "Furosémide : pas de retour à la normale avant fin juin 2027",
+     "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-pas-de-retour-a-la-normale-avant-fin-juin-2027",
+     "source": "Moniteur"
+    }
    ]
   },
   {
