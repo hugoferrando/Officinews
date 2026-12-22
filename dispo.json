@@ -1,7 +1,61 @@
 {
- "updatedAt": "2026-12-20T06:38:31+01:00",
+ "updatedAt": "2026-12-22T06:38:20+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-21",
+   "nom": "Tamiflu 6 mg/ml, poudre pour suspension buvable",
+   "remise": null,
+   "domaines": [
+    "Infectiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-21",
+   "nom": "Sectral 40 mg/ml, solution buvable en flacon",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-21",
+   "nom": "Clomipramine 25 mg, comprimé pelliculé",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-21",
+   "nom": "Capvaxive, solution injectable en seringue préremplie",
+   "remise": null,
+   "domaines": [
+    "Infectiologie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-21",
+   "nom": "Apidra Solostar 100 unités/ml, solution injectable en stylo prérempli",
+   "remise": "2026-12-18",
+   "domaines": [
+    "Endocrinologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-18",
+   "nom": "Xarelto 1 mg/mL, granulés pour suspension buvable, flacon de 250 ml",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
   {
    "statut": "Rupture de stock",
    "maj": "2026-12-18",
@@ -12,7 +66,7 @@
    ]
   },
   {
-   "statut": "Tension d'approvisionnement",
+   "statut": "Rupture de stock",
    "maj": "2026-12-18",
    "nom": "Olanzapine 20 mg, comprimé orodispersible",
    "remise": null,
@@ -139,15 +193,6 @@
    "remise": "2026-12-16",
    "domaines": [
     "Neurologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-12-16",
-   "nom": "Capvaxive, solution injectable en seringue préremplie",
-   "remise": null,
-   "domaines": [
-    "Infectiologie"
    ]
   },
   {
@@ -404,15 +449,6 @@
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-09",
-   "nom": "Clomipramine 25 mg, comprimé pelliculé",
-   "remise": null,
-   "domaines": [
-    "Psychiatrie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-12-09",
    "nom": "Chibroxine 0,3%, collyre en solution",
    "remise": null,
    "domaines": [
@@ -606,15 +642,6 @@
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-03",
-   "nom": "Apidra solostar 100 unités/ml, solution injectable en stylo prérempli",
-   "remise": null,
-   "domaines": [
-    "Endocrinologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-12-03",
    "nom": "Apidra Solostar 100 unités/ml, solution injectable",
    "remise": null,
    "domaines": [
@@ -746,15 +773,6 @@
    "remise": "2026-09-07",
    "domaines": [
     "Cardiologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-27",
-   "nom": "Tamiflu 6 mg/ml, poudre pour suspension buvable",
-   "remise": null,
-   "domaines": [
-    "Infectiologie"
    ]
   },
   {
@@ -1081,15 +1099,6 @@
    "remise": null,
    "domaines": [
     "Hépato-gastroentérologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-13",
-   "nom": "Sectral 40 mg/ml, solution buvable en flacon",
-   "remise": null,
-   "domaines": [
-    "Cardiologie"
    ]
   },
   {
@@ -1852,34 +1861,6 @@
    "remise": null,
    "domaines": [
     "Ophtalmologie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-22",
-   "nom": "Tarka LP 240 mg/4 mg, comprimé à libération prolongée",
-   "remise": "2026-09-17",
-   "domaines": [
-    "Cardiologie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-22",
-   "nom": "Natulan 50 mg, gélule",
-   "remise": "2026-09-22",
-   "domaines": [
-    "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Arrêt de commercialisation",
-   "maj": "2026-09-22",
-   "nom": "Ancotil 1 %, solution pour perfusion",
-   "remise": null,
-   "domaines": [
-    "Dermatologie",
-    "Infectiologie"
    ]
   },
   {

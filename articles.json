@@ -1,6 +1,65 @@
 {
- "updatedAt": "2026-12-21T06:38:19+01:00",
+ "updatedAt": "2026-12-22T06:38:10+01:00",
  "articles": [
+  {
+   "id": "smr-taux-15-5-publies-jo",
+   "date": "2026-12-21",
+   "rank": 1,
+   "source": "Quotidien",
+   "category": "Réglementation",
+   "title": "SMR : les taux de remboursement à 15 % et 5 % enfin publiés",
+   "summary": "Les textes abaissant le remboursement de certains médicaments à 15 % ou 5 % sont parus au Journal officiel, quelques jours avant leur application au 1er janvier 2027.",
+   "comptoir": "Préparer l'équipe et le logiciel pour le 1er janvier : vérifier la mise à jour des taux et prévenir les patients concernés d'un reste à charge plus élevé.",
+   "url": "https://www.lequotidiendupharmacien.fr/gestion-de-lofficine/smr-les-taux-de-remboursement-15-et-5-enfin-publies",
+   "tags": [
+    "remboursement",
+    "SMR",
+    "1er janvier",
+    "Journal officiel"
+   ],
+   "related": []
+  },
+  {
+   "id": "mounjaro-mesures-contraceptives",
+   "date": "2026-12-21",
+   "rank": 2,
+   "source": "Quotidien",
+   "category": "Pharmacovigilance",
+   "title": "Mounjaro : nouvelles mesures contraceptives pour les femmes",
+   "summary": "À la suite de grossesses survenues malgré une pilule chez des patientes traitées par tirzépatide, l'ANSM met en place de nouvelles précautions contraceptives.",
+   "comptoir": "Rappeler aux patientes sous Mounjaro en âge de procréer que l'efficacité de la pilule orale peut être réduite et les orienter vers le prescripteur pour une contraception adaptée.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/mounjaro-nouvelles-mesures-contraceptives-pour-les-femmes",
+   "tags": [
+    "tirzépatide",
+    "Mounjaro",
+    "contraception",
+    "ANSM"
+   ]
+  },
+  {
+   "id": "foundayo-orforglipron-officine",
+   "date": "2026-12-21",
+   "rank": 3,
+   "source": "Quotidien",
+   "category": "Nouveaux médicaments",
+   "title": "Foundayo : le traitement de Lilly arrive en France sans remboursement",
+   "summary": "L'orforglipron, GLP-1 oral, est disponible en officine sur ordonnance mais sans prise en charge par l'Assurance maladie.",
+   "comptoir": "Préciser aux patients que le traitement n'est pas remboursé et rappeler qu'il nécessite une ordonnance ; vérifier les conseils de prise avant la première délivrance.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/foundayo-le-traitement-de-lilly-arrive-en-france-sans-remboursement",
+   "related": [
+    {
+     "label": "aGLP-1 : Foundayo arrive en officine",
+     "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/aglp-1-foundayo-arrive-en-officine",
+     "source": "Moniteur"
+    }
+   ],
+   "tags": [
+    "orforglipron",
+    "GLP-1",
+    "obésité",
+    "non remboursé"
+   ]
+  },
   {
    "id": "venlafaxine-tension-retour-s1-2027",
    "date": "2026-12-19",
