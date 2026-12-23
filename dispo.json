@@ -1,7 +1,43 @@
 {
- "updatedAt": "2026-12-22T06:38:20+01:00",
+ "updatedAt": "2026-12-23T06:38:38+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-22",
+   "nom": "Téralithe LP 400 mg, comprimé",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-22",
+   "nom": "Spécialités à base de bosentan 62,5 mg",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-22",
+   "nom": "Fluoxétine 20 mg, gélule et comprimé dispersible",
+   "remise": "2026-12-22",
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-22",
+   "nom": "Clomipramine 75 mg, comprimé",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-21",
@@ -23,7 +59,25 @@
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-21",
+   "nom": "Sectral 40 mg/ml, solution buvable",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-21",
    "nom": "Clomipramine 25 mg, comprimé pelliculé",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-21",
+   "nom": "Clomipramine 25 mg, comprimé",
    "remise": null,
    "domaines": [
     "Psychiatrie"
@@ -39,9 +93,27 @@
    ]
   },
   {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-21",
+   "nom": "Capvaxive, solution injectable",
+   "remise": null,
+   "domaines": [
+    "Infectiologie"
+   ]
+  },
+  {
    "statut": "Remise à disposition",
    "maj": "2026-12-21",
    "nom": "Apidra Solostar 100 unités/ml, solution injectable en stylo prérempli",
+   "remise": "2026-12-18",
+   "domaines": [
+    "Endocrinologie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-21",
+   "nom": "Apidra Solostar 100 unités/ml, solution injectable",
    "remise": "2026-12-18",
    "domaines": [
     "Endocrinologie"
@@ -637,15 +709,6 @@
     "Néphrologie",
     "Pneumologie",
     "Cardiologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-12-03",
-   "nom": "Apidra Solostar 100 unités/ml, solution injectable",
-   "remise": null,
-   "domaines": [
-    "Endocrinologie"
    ]
   },
   {

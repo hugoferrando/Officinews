@@ -1,6 +1,87 @@
 {
- "updatedAt": "2026-12-22T06:38:10+01:00",
+ "updatedAt": "2026-12-23T06:38:25+01:00",
  "articles": [
+  {
+   "id": "avenant-3-rejete-syndicats",
+   "date": "2026-12-22",
+   "rank": 1,
+   "source": "FSPF",
+   "category": "Profession",
+   "title": "Négociations conventionnelles : la FSPF demande des avancées rapides",
+   "summary": "La FSPF estime qu'un accord reste possible avec l'Assurance maladie sur la suite de l'avenant 3 et réclame des avancées rapides. Le Quotidien rapporte que les deux syndicats ont pourtant refusé les propositions de la CNAM, ce qui menace une conclusion avant la fin de l'année.",
+   "comptoir": "Rien ne change au comptoir pour l'instant : les nouvelles rémunérations ou missions de l'avenant 3 ne sont pas encore actées.",
+   "url": "https://www.fspf.fr/negociations-conventionnelles-la-fspf-demande-la-concretisation-rapide-des-avancees-pour-les-pharmaciens/",
+   "related": [
+    {
+     "label": "Les deux syndicats rejettent l'Avenant 3",
+     "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/les-deux-syndicats-rejettent-lavenant-3",
+     "source": "Quotidien"
+    },
+    {
+     "label": "Sans paiement à l'acte pour Osys, l'USPO ne signera pas l'avenant 3",
+     "url": "https://www.lemoniteurdespharmacies.fr/nouvelles-missions/prevention/sans-paiement-a-lacte-pour-osys-luspo-ne-signera-pas-lavenant-3-a-la-convention-pharmaceutique",
+     "source": "Moniteur"
+    }
+   ],
+   "tags": [
+    "avenant 3",
+    "convention",
+    "Assurance maladie",
+    "Osys"
+   ]
+  },
+  {
+   "id": "fspf-si-mitm-11-janvier",
+   "date": "2026-12-22",
+   "rank": 2,
+   "source": "FSPF",
+   "category": "Ruptures & tensions",
+   "title": "SI-MITM : transmission des données décalée au 11 janvier 2027",
+   "summary": "Le début de la transmission des données de stock dans l'expérimentation nationale sur les médicaments d'intérêt thérapeutique majeur est repoussé au 11 janvier 2027.",
+   "comptoir": "Si l'officine est inscrite à l'expérimentation MITM, la transmission des données de stock ne démarre qu'au 11 janvier 2027 : vérifier le paramétrage avec l'éditeur du LGO.",
+   "url": "https://www.fspf.fr/si-mitm-transmission-des-donnees-decalee-au-11-janvier-2027/",
+   "tags": [
+    "MITM",
+    "stocks",
+    "expérimentation",
+    "LGO"
+   ]
+  },
+  {
+   "id": "prescrire-12-medicaments-conseil",
+   "date": "2026-12-22",
+   "rank": 7,
+   "source": "Moniteur",
+   "category": "Pharmacovigilance",
+   "title": "Toux, nausées, troubles digestifs : ces 12 médicaments conseil à éviter selon Prescrire",
+   "summary": "Prescrire dresse une liste de 12 médicaments de conseil dont la balance bénéfice-risque est jugée défavorable pour la toux, les nausées et les troubles digestifs.",
+   "comptoir": "Parcourir la liste pour repenser les conseils habituels sur la toux et les troubles digestifs, sans oublier qu'il s'agit d'un avis de revue indépendante.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/toux-nausees-troubles-digestifs-ces-12-medicaments-conseil-a-eviter-selon-prescrire",
+   "tags": [
+    "Prescrire",
+    "conseil",
+    "toux",
+    "OTC"
+   ],
+   "approx": true
+  },
+  {
+   "id": "wainzua-eplontersen",
+   "date": "2026-12-22",
+   "rank": 8,
+   "source": "Moniteur",
+   "category": "Nouveaux médicaments",
+   "title": "Wainzua : un oligonucléotide antisens contre l'amylose héréditaire à transthyrétine",
+   "summary": "Wainzua (eplontersen) est un traitement mensuel sous-cutané de la polyneuropathie de stade 1 ou 2 de l'amylose héréditaire à transthyrétine, avec supplémentation quotidienne en vitamine A.",
+   "comptoir": "Rappeler au patient la supplémentation quotidienne en vitamine A associée au traitement.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/fiches-medicaments/wainzua-un-oligonucleotide-antisens-contre-lamylose-hereditaire-a-transthyretine",
+   "tags": [
+    "Wainzua",
+    "eplontersen",
+    "amylose"
+   ],
+   "approx": true
+  },
   {
    "id": "smr-taux-15-5-publies-jo",
    "date": "2026-12-21",
