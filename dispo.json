@@ -1,12 +1,30 @@
 {
- "updatedAt": "2026-12-23T06:38:38+01:00",
+ "updatedAt": "2026-12-24T06:38:24+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-22",
+   "nom": "Téralithe LP 400 mg, comprimé sécable à libération prolongée",
+   "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-22",
    "nom": "Téralithe LP 400 mg, comprimé",
    "remise": null,
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-22",
+   "nom": "Spécialités à base de fluoxétine 20 mg, gélule et comprimé dispersible sécable",
+   "remise": "2026-12-22",
    "domaines": [
     "Psychiatrie"
    ]
@@ -25,6 +43,15 @@
    "maj": "2026-12-22",
    "nom": "Fluoxétine 20 mg, gélule et comprimé dispersible",
    "remise": "2026-12-22",
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-22",
+   "nom": "Clomipramine 75 mg, comprimé pelliculé sécable",
+   "remise": null,
    "domaines": [
     "Psychiatrie"
    ]
@@ -507,15 +534,6 @@
    "remise": null,
    "domaines": [
     "Infectiologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-12-09",
-   "nom": "Clomipramine 75 mg, comprimé pelliculé sécable",
-   "remise": null,
-   "domaines": [
-    "Psychiatrie"
    ]
   },
   {
@@ -1099,15 +1117,6 @@
    "remise": "2026-11-19",
    "domaines": [
     "Cardiologie"
-   ]
-  },
-  {
-   "statut": "Tension d'approvisionnement",
-   "maj": "2026-11-18",
-   "nom": "Téralithe LP 400 mg, comprimé sécable à libération prolongée",
-   "remise": null,
-   "domaines": [
-    "Psychiatrie"
    ]
   },
   {

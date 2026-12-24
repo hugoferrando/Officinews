@@ -1,6 +1,70 @@
 {
- "updatedAt": "2026-12-23T06:38:25+01:00",
+ "updatedAt": "2026-12-24T06:38:12+01:00",
  "articles": [
+  {
+   "id": "ansm-clomipramine-tensions",
+   "date": "2026-12-23",
+   "rank": 1,
+   "source": "ANSM",
+   "category": "Ruptures & tensions",
+   "title": "Tensions en clomipramine : évitez les initiations de traitement",
+   "summary": "L'ANSM signale des difficultés d'approvisionnement en clomipramine et demande de ne pas instaurer de nouveau traitement tant que la tension dure. Le retour à la normale du dosage 25 mg est annoncé pour mars 2027.",
+   "comptoir": "Ne pas initier de clomipramine pour un nouveau patient : renvoyer vers le prescripteur pour une alternative, et anticiper les renouvellements des patients déjà traités.",
+   "url": "https://ansm.sante.fr/actualites/tensions-en-clomipramine-evitez-les-initiations-de-traitement",
+   "related": [
+    {
+     "label": "Le Moniteur : tensions sur la clomipramine",
+     "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/tensions-sur-la-clomipramine-pas-de-nouvelle-initiation-de-traitement",
+     "source": "Moniteur"
+    }
+   ],
+   "tags": [
+    "clomipramine",
+    "tension",
+    "antidépresseur",
+    "ANSM"
+   ]
+  },
+  {
+   "id": "fspf-taux-remboursement-2027-arrete",
+   "date": "2026-12-23",
+   "rank": 2,
+   "source": "FSPF",
+   "category": "Réglementation",
+   "title": "Nouveaux taux de remboursement au 1er janvier 2027 : ce qui change à l'officine",
+   "summary": "Les textes fixant les nouveaux taux de remboursement sont enfin parus par arrêté du 18 décembre 2026, quinze jours avant leur entrée en vigueur. Le Quotidien détaille la liste des médicaments concernés.",
+   "comptoir": "Prévoir la mise à jour du logiciel et informer les patients concernés avant le 1er janvier ; consulter la liste des médicaments touchés.",
+   "url": "https://www.fspf.fr/nouveaux-taux-de-remboursement-au-1er-janvier-2027-ce-qui-change-a-lofficine/",
+   "related": [
+    {
+     "label": "Le Quotidien : les médicaments concernés",
+     "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/les-medicaments-concernes-par-la-baisse-du-taux-de-remboursement",
+     "source": "Quotidien"
+    }
+   ],
+   "tags": [
+    "remboursement",
+    "SMR",
+    "1er janvier",
+    "arrêté"
+   ]
+  },
+  {
+   "id": "fluoxetine-20mg-retour-normale",
+   "date": "2026-12-23",
+   "rank": 3,
+   "source": "Quotidien",
+   "category": "Ruptures & tensions",
+   "title": "Fluoxétine 20 mg : un retour à la normale attendu « dans les prochaines semaines »",
+   "summary": "Après trois mois de tensions, les autorités prévoient un retour à un approvisionnement normal en fluoxétine 20 mg d'ici quelques semaines.",
+   "comptoir": "Les mesures de dépannage restent d'actualité pour l'instant ; rassurer les patients sur une amélioration prochaine.",
+   "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/fluoxetine-20-mg-un-retour-la-normale-attendu-dans-les-prochaines-semaines",
+   "tags": [
+    "fluoxétine",
+    "rupture",
+    "antidépresseur"
+   ]
+  },
   {
    "id": "avenant-3-rejete-syndicats",
    "date": "2026-12-22",
