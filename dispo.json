@@ -1,7 +1,25 @@
 {
- "updatedAt": "2026-12-24T06:38:24+01:00",
+ "updatedAt": "2026-12-25T06:38:31+01:00",
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
  "items": [
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-24",
+   "nom": "Revatio 10 mg/ml, poudre pour suspension buvable",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-24",
+   "nom": "Paxlovid 150 mg + 100 mg, comprimé pelliculé",
+   "remise": null,
+   "domaines": [
+    "Infectiologie"
+   ]
+  },
   {
    "statut": "Tension d'approvisionnement",
    "maj": "2026-12-22",
@@ -27,6 +45,24 @@
    "remise": "2026-12-22",
    "domaines": [
     "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Remise à disposition",
+   "maj": "2026-12-22",
+   "nom": "Spécialités à base de fluoxétine 20 mg en gélule et en comprimé dispersible sécable",
+   "remise": "2026-12-22",
+   "domaines": [
+    "Psychiatrie"
+   ]
+  },
+  {
+   "statut": "Tension d'approvisionnement",
+   "maj": "2026-12-22",
+   "nom": "Spécialités à base de bosentan monohydraté 62,5 mg",
+   "remise": null,
+   "domaines": [
+    "Cardiologie"
    ]
   },
   {
@@ -1904,26 +1940,6 @@
    "remise": null,
    "domaines": [
     "Oncologie/Radiothérapie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-25",
-   "nom": "Glimezit 1000 mg, comprimé effervescent",
-   "remise": "2026-09-25",
-   "domaines": [
-    "Endocrinologie"
-   ]
-  },
-  {
-   "statut": "Remise à disposition",
-   "maj": "2026-09-25",
-   "nom": "Célestène 4 mg/1 ml, solution injectable",
-   "remise": "2026-09-25",
-   "domaines": [
-    "Dermatologie",
-    "ORL",
-    "Rhumatologie"
    ]
   },
   {

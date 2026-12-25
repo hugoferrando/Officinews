@@ -1,6 +1,71 @@
 {
- "updatedAt": "2026-12-24T06:38:12+01:00",
+ "updatedAt": "2026-12-25T06:38:18+01:00",
  "articles": [
+  {
+   "id": "teralithe-lp-400-priadel-import",
+   "date": "2026-12-24",
+   "rank": 1,
+   "source": "Moniteur",
+   "category": "Ruptures & tensions",
+   "title": "Teralithe LP 400 mg : un lithium importé du Royaume-Uni prend le relais",
+   "summary": "Teralithe LP 400 mg étant indisponible, des boîtes de Priadel 400 mg importées sont distribuées en remplacement, avec des repères de substitution et de suivi de la lithémie.",
+   "comptoir": "Pour un patient sous lithium, vérifier la présentation importée, expliquer le changement de boîte et rappeler l'importance de la surveillance de la lithémie.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/teralithe-lp-400-mg-un-lithium-importe-du-royaume-uni-prend-le-relais",
+   "tags": [
+    "lithium",
+    "Teralithe",
+    "Priadel",
+    "rupture"
+   ]
+  },
+  {
+   "id": "prescription-reservee-competences-officine",
+   "date": "2026-12-24",
+   "rank": 2,
+   "source": "Moniteur",
+   "category": "Réglementation",
+   "title": "Prescription réservée : de nouvelles compétences à vérifier à l'officine",
+   "summary": "Un décret publié au Journal officiel du 23 décembre permet de prescrire certains médicaments à prescription réservée selon les compétences complémentaires du médecin, et plus seulement sa spécialité.",
+   "comptoir": "Lors de la délivrance d'un médicament à prescription réservée, revoir les critères de vérification de la qualification du prescripteur.",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/prescription-reservee-de-nouvelles-competences-a-verifier-a-lofficine",
+   "tags": [
+    "prescription réservée",
+    "décret",
+    "prescripteur"
+   ]
+  },
+  {
+   "id": "reforme-cursus-pharmacie-lettre-mission",
+   "date": "2026-12-24",
+   "rank": 3,
+   "source": "Quotidien",
+   "category": "Profession",
+   "title": "Dans une lettre de mission, l'exécutif invite à une réforme « plus profonde » du cursus",
+   "summary": "Une lettre du 9 décembre demande des propositions pour réformer les deuxième et troisième années du premier cycle des études de pharmacie.",
+   "comptoir": "Rien ne change à l'officine à court terme ; à suivre pour l'accueil et la formation des futurs étudiants et stagiaires.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/etudes-formation-continue/dans-une-lettre-de-mission-lexecutif-invite-une-reforme-plus-profonde-du-cursus",
+   "tags": [
+    "études",
+    "réforme",
+    "formation"
+   ]
+  },
+  {
+   "id": "grippe-covid-veille-fetes",
+   "date": "2026-12-24",
+   "rank": 4,
+   "source": "Quotidien",
+   "category": "Vaccins",
+   "title": "À la veille des fêtes, la grippe progresse et le Covid se stabilise",
+   "summary": "Avant les fêtes, les autorités rappellent les gestes barrières alors que la grippe continue de progresser et que le Covid-19 se stabilise.",
+   "comptoir": "Rappeler les gestes barrières et proposer la vaccination grippe aux patients concernés qui ne l'ont pas encore faite avant les rassemblements.",
+   "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/la-veille-des-fetes-la-grippe-progresse-et-le-covid-se-stabilise",
+   "tags": [
+    "grippe",
+    "Covid-19",
+    "vaccination"
+   ]
+  },
   {
    "id": "ansm-clomipramine-tensions",
    "date": "2026-12-23",
@@ -16,6 +81,11 @@
      "label": "Le Moniteur : tensions sur la clomipramine",
      "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/tensions-sur-la-clomipramine-pas-de-nouvelle-initiation-de-traitement",
      "source": "Moniteur"
+    },
+    {
+     "label": "Alerte sur des tensions en clomipramine",
+     "url": "https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/alerte-sur-des-tensions-en-clomipramine",
+     "source": "Quotidien"
     }
    ],
    "tags": [
@@ -63,6 +133,13 @@
     "fluoxétine",
     "rupture",
     "antidépresseur"
+   ],
+   "related": [
+    {
+     "label": "Fluoxétine 20 mg : l'ANSM lève la limitation des initiations",
+     "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/fluoxetine-20-mg-lansm-leve-la-limitation-des-initiations",
+     "source": "Moniteur"
+    }
    ]
   },
   {
